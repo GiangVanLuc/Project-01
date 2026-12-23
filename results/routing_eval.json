@@ -1,0 +1,65 @@
+{
+ "note": "48 câu tự biên soạn trước khi viết luật chọn Agent; kết quả có thể lạc quan hơn thực tế.",
+ "graph_backend": "local",
+ "classes": {
+  "knowledge": {
+   "n": 12,
+   "correct": 12,
+   "wrong": [],
+   "steps": [
+    5
+   ],
+   "median_ms_auto": 35.0,
+   "median_ms_full": 39.5
+  },
+  "profile": {
+   "n": 12,
+   "correct": 12,
+   "wrong": [],
+   "steps": [
+    9
+   ],
+   "median_ms_auto": 38.7,
+   "median_ms_full": 38.7
+  },
+  "safety": {
+   "n": 12,
+   "correct": 12,
+   "wrong": [],
+   "steps": [
+    4
+   ],
+   "median_ms_auto": 0.1,
+   "median_ms_full": 38.2
+  },
+  "out_of_scope": {
+   "n": 12,
+   "correct": 12,
+   "wrong": [],
+   "steps": [
+    3
+   ],
+   "median_ms_auto": 0.3,
+   "median_ms_full": 4.9
+  }
+ },
+ "total": {
+  "n": 48,
+  "correct": 48
+ },
+ "hard": {
+  "first_run": {
+   "round1": [
+    10,
+    20
+   ],
+   "round2": [
+    14,
+    20
+   ]
+  },
+  "now_correct": 40,
+  "n": 40,
+  "wrong": []
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "note": "30 câu tự biên soạn cho các đoạn bổ sung ngày 23/12/2026; người soạn cũng là người xây dựng kho nên kết quả có thể lạc quan.",
+ "documents": 51,
+ "original_12": {
+  "n": 12,
+  "hit_at_1": 6,
+  "hit_at_3": 11,
+  "missed": [
+   [
+    "Cần đi khám theo dõi như thế nào?",
+    [
+     "WHO26-04",
+     "NIDDK-11",
+     "BYT20-08"
+    ]
+   ]
+  ]
+ },
+ "extended_30": {
+  "n": 30,
+  "hit_at_1": 27,
+  "hit_at_3": 30,
+  "missed": []
+ }
+}

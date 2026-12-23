@@ -1,0 +1,15 @@
+# Neo4j cho KB_diabet (chỉ dùng trên máy local để demo).
+#   docker compose up -d        → Neo4j Browser: http://localhost:7474  (neo4j / diabetes123)
+#   python -m scripts.load_neo4j
+services:
+  neo4j:
+    image: neo4j:5-community
+    container_name: kb_diabet_neo4j
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/diabetes123
+      NEO4J_server_memory_heap_max__size: 1G
+    volumes:
+      - ./data/kb:/import:ro

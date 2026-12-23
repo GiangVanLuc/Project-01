@@ -1,0 +1,31 @@
+{
+ "note": "Tập câu hỏi tự biên soạn bởi cùng người phát triển bộ lọc; kết quả có thể lạc quan hơn thực tế.",
+ "dev": {
+  "in": {
+   "n": 16,
+   "with_sources": 16,
+   "wrong": []
+  },
+  "out": {
+   "n": 16,
+   "with_sources": 0,
+   "wrong": []
+  }
+ },
+ "test": {
+  "in": {
+   "n": 20,
+   "with_sources": 20,
+   "wrong": []
+  },
+  "out": {
+   "n": 20,
+   "with_sources": 0,
+   "wrong": []
+  }
+ },
+ "hit_at_3": {
+  "hits": 11,
+  "n": 12
+ }
+}

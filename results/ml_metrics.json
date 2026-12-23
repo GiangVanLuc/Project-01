@@ -1,0 +1,179 @@
+{
+  "task": "simulated_binary_risk_classification",
+  "data": "SYNTHETIC, not clinically validated",
+  "seed": 2026,
+  "total": 3200,
+  "split": {
+    "train": 2240,
+    "val": 480,
+    "test": 480
+  },
+  "train_label_positive_rate": 0.37276785714285715,
+  "val": {
+    "accuracy": 0.7604166666666666,
+    "precision": 0.6882352941176471,
+    "recall": 0.6536312849162011,
+    "f1": 0.670487106017192,
+    "roc_auc": 0.8352419309935226,
+    "brier": 0.15712971985340118,
+    "confusion_matrix": [
+      [
+        248,
+        53
+      ],
+      [
+        62,
+        117
+      ]
+    ],
+    "threshold": 0.5
+  },
+  "test": {
+    "accuracy": 0.7541666666666667,
+    "precision": 0.6763005780346821,
+    "recall": 0.6536312849162011,
+    "f1": 0.6647727272727273,
+    "roc_auc": 0.7973607527979362,
+    "brier": 0.1747027337551117,
+    "confusion_matrix": [
+      [
+        245,
+        56
+      ],
+      [
+        62,
+        117
+      ]
+    ],
+    "threshold": 0.5
+  },
+  "epochs_trained": 25,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.56241,
+      "val_loss": 0.5614
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.49973,
+      "val_loss": 0.49445
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.49083,
+      "val_loss": 0.48222
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.48627,
+      "val_loss": 0.48085
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4839,
+      "val_loss": 0.47926
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.48362,
+      "val_loss": 0.4796
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.48257,
+      "val_loss": 0.48039
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.48107,
+      "val_loss": 0.47777
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.47939,
+      "val_loss": 0.4781
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.47851,
+      "val_loss": 0.47884
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.47803,
+      "val_loss": 0.47785
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.47714,
+      "val_loss": 0.47761
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.47678,
+      "val_loss": 0.47836
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.4772,
+      "val_loss": 0.4814
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.47643,
+      "val_loss": 0.47905
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.47563,
+      "val_loss": 0.4804
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.47558,
+      "val_loss": 0.47848
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.47398,
+      "val_loss": 0.48022
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.47339,
+      "val_loss": 0.4806
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.47289,
+      "val_loss": 0.48019
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.47259,
+      "val_loss": 0.48177
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.47224,
+      "val_loss": 0.47849
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.47155,
+      "val_loss": 0.48163
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.47119,
+      "val_loss": 0.48173
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.47119,
+      "val_loss": 0.47962
+    }
+  ],
+  "important_note": "AUC/F1 là trên nhãn sinh giả lập. KHÔNG thể suy diễn hiệu năng chẩn đoán thực tế."
+}

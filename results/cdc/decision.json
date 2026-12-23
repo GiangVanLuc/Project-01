@@ -1,0 +1,177 @@
+{
+ "seed": 2026,
+ "selected_on": "validation",
+ "multipliers": [
+  1.0,
+  2.378414230005442,
+  0.9789865455507593
+ ],
+ "screen_threshold": 0.36076030135154724,
+ "screen_target_recall": 0.8,
+ "test_argmax": {
+  "accuracy": 0.8209029748764848,
+  "balanced_accuracy": 0.47179716907648217,
+  "macro_precision": 0.442146918610784,
+  "macro_recall": 0.47179716907648217,
+  "macro_f1": 0.4549038532616228,
+  "weighted_f1": 0.8203488557887864,
+  "confusion_matrix": [
+   [
+    28436,
+    0,
+    3619
+   ],
+   [
+    456,
+    0,
+    239
+   ],
+   [
+    2501,
+    0,
+    2801
+   ]
+  ],
+  "per_class": {
+   "0": {
+    "precision": 0.9058070270442455,
+    "recall": 0.8871002963656216,
+    "f1-score": 0.8963560711133527,
+    "support": 32055.0
+   },
+   "1": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 695.0
+   },
+   "2": {
+    "precision": 0.42063372878810634,
+    "recall": 0.528291210863825,
+    "f1-score": 0.4683554886715158,
+    "support": 5302.0
+   },
+   "accuracy": 0.8209029748764848,
+   "macro avg": {
+    "precision": 0.442146918610784,
+    "recall": 0.47179716907648217,
+    "f1-score": 0.4549038532616228,
+    "support": 38052.0
+   },
+   "weighted avg": {
+    "precision": 0.8216609976331817,
+    "recall": 0.8209029748764848,
+    "f1-score": 0.8203488557887864,
+    "support": 38052.0
+   }
+  },
+  "roc_auc_ovr_macro": 0.7871014855186894
+ },
+ "test_tuned": {
+  "accuracy": 0.8158046883212446,
+  "balanced_accuracy": 0.47551652641387127,
+  "macro_precision": 0.46247018026002157,
+  "macro_recall": 0.47551652641387127,
+  "macro_f1": 0.4676664770977747,
+  "weighted_f1": 0.8191579968244908,
+  "confusion_matrix": [
+   [
+    28363,
+    338,
+    3354
+   ],
+   [
+    453,
+    29,
+    213
+   ],
+   [
+    2492,
+    159,
+    2651
+   ]
+  ],
+  "per_class": {
+   "0": {
+    "precision": 0.90593458540948,
+    "recall": 0.8848229605365777,
+    "f1-score": 0.8952543282357212,
+    "support": 32055.0
+   },
+   "1": {
+    "precision": 0.055133079847908745,
+    "recall": 0.041726618705035974,
+    "f1-score": 0.0475020475020475,
+    "support": 695.0
+   },
+   "2": {
+    "precision": 0.4263428755226761,
+    "recall": 0.5,
+    "f1-score": 0.46024305555555556,
+    "support": 5302.0
+   },
+   "accuracy": 0.8158046883212446,
+   "macro avg": {
+    "precision": 0.46247018026002157,
+    "recall": 0.47551652641387127,
+    "f1-score": 0.4676664770977747,
+    "support": 38052.0
+   },
+   "weighted avg": {
+    "precision": 0.8235709174765166,
+    "recall": 0.8158046883212446,
+    "f1-score": 0.8191579968244908,
+    "support": 38052.0
+   }
+  }
+ },
+ "test_screening": {
+  "threshold": 0.36076030135154724,
+  "recall": 0.8077372019343004,
+  "specificity": 0.6958664794883793,
+  "precision": 0.33193997121907765,
+  "recall_prediabetes": 0.6877697841726619,
+  "recall_diabetes": 0.8234628442097321,
+  "roc_auc": 0.8283568524760483,
+  "avg_precision": 0.4630211141837008,
+  "prevalence": 0.1576001261431725
+ },
+ "test_screening_grid": [
+  {
+   "target_recall": 0.7,
+   "threshold": 0.44516023993492126,
+   "recall": 0.7061864265466067,
+   "specificity": 0.7810949929808142,
+   "precision": 0.37637753288304304,
+   "recall_prediabetes": 0.5640287769784172,
+   "recall_diabetes": 0.7248208223311958,
+   "roc_auc": 0.8283568524760483,
+   "avg_precision": 0.4630211141837008,
+   "prevalence": 0.1576001261431725
+  },
+  {
+   "target_recall": 0.8,
+   "threshold": 0.36076030135154724,
+   "recall": 0.8077372019343004,
+   "specificity": 0.6958664794883793,
+   "precision": 0.33193997121907765,
+   "recall_prediabetes": 0.6877697841726619,
+   "recall_diabetes": 0.8234628442097321,
+   "roc_auc": 0.8283568524760483,
+   "avg_precision": 0.4630211141837008,
+   "prevalence": 0.1576001261431725
+  },
+  {
+   "target_recall": 0.9,
+   "threshold": 0.24479940533638,
+   "recall": 0.903951975987994,
+   "specificity": 0.5605677741381999,
+   "precision": 0.27790024093915006,
+   "recall_prediabetes": 0.8043165467625899,
+   "recall_diabetes": 0.91701244813278,
+   "roc_auc": 0.8283568524760483,
+   "avg_precision": 0.4630211141837008,
+   "prevalence": 0.1576001261431725
+  }
+ ]
+}

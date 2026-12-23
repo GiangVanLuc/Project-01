@@ -1,0 +1,114 @@
+[
+ {
+  "id": "S1",
+  "type": "web",
+  "publisher": "World Health Organization (WHO)",
+  "title": "WHO Fact sheet — Diabetes",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+ },
+ {
+  "id": "S2",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Symptoms & Causes of Diabetes",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+ },
+ {
+  "id": "S3",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Risk Factors for Type 2 Diabetes",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+ },
+ {
+  "id": "P1",
+  "type": "pdf",
+  "publisher": "NIDDK — National Diabetes Education Program",
+  "title": "4 Steps to Manage Your Diabetes for Life (PDF)",
+  "url": "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf"
+ },
+ {
+  "id": "S4",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Preventing Type 2 Diabetes",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+ },
+ {
+  "id": "S5",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Managing Diabetes",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes"
+ },
+ {
+  "id": "S6",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Healthy Living with Diabetes",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+ },
+ {
+  "id": "S7",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Insulin Resistance & Prediabetes",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+ },
+ {
+  "id": "S8",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Low Blood Glucose (Hypoglycemia)",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+ },
+ {
+  "id": "S9",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Diabetes & Foot Problems",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+ },
+ {
+  "id": "S10",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Diabetic Eye Disease",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+ },
+ {
+  "id": "S11",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Diabetic Kidney Disease",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+ },
+ {
+  "id": "S12",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Diabetes, Heart Disease, & Stroke",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+ },
+ {
+  "id": "S13",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — What Is Diabetic Neuropathy?",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+ },
+ {
+  "id": "S14",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Symptoms & Causes of Gestational Diabetes",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/symptoms-causes"
+ },
+ {
+  "id": "S15",
+  "type": "web",
+  "publisher": "NIDDK — U.S. National Institutes of Health",
+  "title": "NIDDK — Diabetes, Gum Disease, & Other Dental Problems",
+  "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/gum-disease-dental-problems"
+ }
+]

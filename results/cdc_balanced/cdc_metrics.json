@@ -1,0 +1,289 @@
+{
+  "status": "measured_on_loaded_csv",
+  "data_source": "CDC Diabetes Health Indicators / BRFSS 2015 (UCI #891)",
+  "source_url": "https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators",
+  "source_file": "diabetes_012_health_indicators_BRFSS2015.csv",
+  "source_sha256": "a971809d0786d2d7d7f6070f83dfe8af9d860ea33a79e0e2701c8a49f78f9861",
+  "seed": 2026,
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "target": "Diabetes_012",
+  "label_names": {
+    "0": "Khong ghi nhan tieu duong",
+    "1": "Tien tieu duong",
+    "2": "Tieu duong"
+  },
+  "total": 253680,
+  "class_counts": {
+    "0": 213703,
+    "1": 4631,
+    "2": 35346
+  },
+  "split": {
+    "train": 177576,
+    "validation": 38052,
+    "test": 38052
+  },
+  "method": "stratified 70/15/15; train-only imputation/scaling; weighted 21-64-32-3 MLP",
+  "epochs": 9,
+  "weighting": "balanced",
+  "class_weighting": [
+    0.056403739083492485,
+    2.6025749959832845,
+    0.3410212649332232
+  ],
+  "baseline_test": {
+    "accuracy": 0.8423998738568275,
+    "balanced_accuracy": 0.3333333333333333,
+    "macro_precision": 0.2807999579522758,
+    "macro_recall": 0.3333333333333333,
+    "macro_f1": 0.3048197754860428,
+    "weighted_f1": 0.7703404212555267,
+    "confusion_matrix": [
+      [
+        32055,
+        0,
+        0
+      ],
+      [
+        695,
+        0,
+        0
+      ],
+      [
+        5302,
+        0,
+        0
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.8423998738568275,
+        "recall": 1.0,
+        "f1-score": 0.9144593264581283,
+        "support": 32055.0
+      },
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 695.0
+      },
+      "2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5302.0
+      },
+      "accuracy": 0.8423998738568275,
+      "macro avg": {
+        "precision": 0.2807999579522758,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3048197754860428,
+        "support": 38052.0
+      },
+      "weighted avg": {
+        "precision": 0.7096375474739988,
+        "recall": 0.8423998738568275,
+        "f1-score": 0.7703404212555267,
+        "support": 38052.0
+      }
+    }
+  },
+  "validation": {
+    "accuracy": 0.6448018500998633,
+    "balanced_accuracy": 0.5109992702209011,
+    "macro_precision": 0.43544467390065295,
+    "macro_recall": 0.5109992702209011,
+    "macro_f1": 0.4204358793069057,
+    "weighted_f1": 0.7113815960723914,
+    "confusion_matrix": [
+      [
+        20686,
+        4091,
+        7279
+      ],
+      [
+        186,
+        129,
+        379
+      ],
+      [
+        825,
+        756,
+        3721
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.9534036963635526,
+        "recall": 0.6453082106313951,
+        "f1-score": 0.7696686696556472,
+        "support": 32056.0
+      },
+      "1": {
+        "precision": 0.02592443729903537,
+        "recall": 0.18587896253602307,
+        "f1-score": 0.0455026455026455,
+        "support": 694.0
+      },
+      "2": {
+        "precision": 0.32700588803937075,
+        "recall": 0.7018106374952848,
+        "f1-score": 0.4461363227624243,
+        "support": 5302.0
+      },
+      "accuracy": 0.6448018500998633,
+      "macro avg": {
+        "precision": 0.43544467390065295,
+        "recall": 0.5109992702209011,
+        "f1-score": 0.4204358793069057,
+        "support": 38052.0
+      },
+      "weighted avg": {
+        "precision": 0.8492086005597687,
+        "recall": 0.6448018500998633,
+        "f1-score": 0.7113815960723914,
+        "support": 38052.0
+      }
+    },
+    "roc_auc_ovr_macro": 0.7653462258184988
+  },
+  "test": {
+    "accuracy": 0.6507410911384421,
+    "balanced_accuracy": 0.516103385453659,
+    "macro_precision": 0.4387369342150788,
+    "macro_recall": 0.516103385453659,
+    "macro_f1": 0.42528061873408207,
+    "weighted_f1": 0.7161990407540297,
+    "confusion_matrix": [
+      [
+        20850,
+        4092,
+        7113
+      ],
+      [
+        197,
+        128,
+        370
+      ],
+      [
+        798,
+        720,
+        3784
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.9544518196383612,
+        "recall": 0.6504445484323819,
+        "f1-score": 0.7736549165120594,
+        "support": 32055.0
+      },
+      "1": {
+        "precision": 0.025910931174089068,
+        "recall": 0.1841726618705036,
+        "f1-score": 0.045430346051464066,
+        "support": 695.0
+      },
+      "2": {
+        "precision": 0.335848051832786,
+        "recall": 0.7136929460580913,
+        "f1-score": 0.4567565936387229,
+        "support": 5302.0
+      },
+      "accuracy": 0.6507410911384421,
+      "macro avg": {
+        "precision": 0.4387369342150788,
+        "recall": 0.516103385453659,
+        "f1-score": 0.42528061873408207,
+        "support": 38052.0
+      },
+      "weighted avg": {
+        "precision": 0.8512989474006909,
+        "recall": 0.6507410911384421,
+        "f1-score": 0.7161990407540297,
+        "support": 38052.0
+      }
+    },
+    "roc_auc_ovr_macro": 0.7711050287244242
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.94659,
+      "val_loss": 0.95702,
+      "val_macro_f1": 0.42044
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.94147,
+      "val_loss": 0.95288,
+      "val_macro_f1": 0.41413
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.93812,
+      "val_loss": 0.95029,
+      "val_macro_f1": 0.41699
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.93629,
+      "val_loss": 0.9497,
+      "val_macro_f1": 0.40901
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.93584,
+      "val_loss": 0.95177,
+      "val_macro_f1": 0.41982
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.93341,
+      "val_loss": 0.94993,
+      "val_macro_f1": 0.41476
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.93308,
+      "val_loss": 0.95103,
+      "val_macro_f1": 0.41737
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.93113,
+      "val_loss": 0.94807,
+      "val_macro_f1": 0.41668
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.93011,
+      "val_loss": 0.94805,
+      "val_macro_f1": 0.41451
+    }
+  ],
+  "interpretation": "Survey-label classification; not clinical diagnosis or a validated individual risk score."
+}

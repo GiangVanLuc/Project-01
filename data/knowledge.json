@@ -1,0 +1,655 @@
+[
+  {
+    "id": "ADA26-01",
+    "title": "Các xét nghiệm chẩn đoán tiểu đường",
+    "text": "Theo ADA Standards of Care 2026, các xét nghiệm dùng trong chẩn đoán ở người không mang thai gồm HbA1c, đường huyết tương lúc đói, nghiệm pháp dung nạp glucose 2 giờ và đường huyết ngẫu nhiên trong điều kiện có triệu chứng điển hình. Kết quả bất thường thường cần xét nghiệm xác nhận khi không có tăng đường huyết rõ ràng.",
+    "topics": [
+      "xet_nghiem",
+      "chan_doan",
+      "hba1c",
+      "duong_huyet"
+    ],
+    "source": "ADA Standards of Care 2026, Section 2",
+    "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+    "section": "Diagnosis and Classification"
+  },
+  {
+    "id": "ADA26-02",
+    "title": "Giới hạn xét nghiệm HbA1c",
+    "text": "Theo ADA 2026, HbA1c từ 6,5% trở lên là một tiêu chí xét nghiệm cho tiểu đường ở người không mang thai khi sử dụng phương pháp xét nghiệm phù hợp; mức 5,7 đến 6,4% thường được phân loại tiền tiểu đường. Giá trị đơn lẻ từ giao diện ứng dụng không đủ để chẩn đoán.",
+    "topics": [
+      "hba1c",
+      "xet_nghiem",
+      "chan_doan"
+    ],
+    "source": "ADA Standards of Care 2026, Section 2",
+    "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+    "section": "Diagnostic Tests"
+  },
+  {
+    "id": "ADA26-03",
+    "title": "Giới hạn đường huyết lúc đói",
+    "text": "Theo ADA 2026, đường huyết tương lúc đói từ 126 mg/dL trở lên là tiêu chí xét nghiệm tiểu đường đối với người không mang thai. Lúc đói được định nghĩa là không nạp calo trong tối thiểu 8 giờ. Giá trị 100–125 mg/dL thuộc dải tiền tiểu đường; chẩn đoán cần bác sĩ và quy trình xét nghiệm phù hợp.",
+    "topics": [
+      "duong_huyet",
+      "xet_nghiem",
+      "chan_doan"
+    ],
+    "source": "ADA Standards of Care 2026, Section 2",
+    "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+    "section": "Diagnostic Tests"
+  },
+  {
+    "id": "ADA26-04",
+    "title": "Xác nhận kết quả xét nghiệm",
+    "text": "ADA 2026 nhấn mạnh rằng nếu không có tăng đường huyết rõ ràng, chẩn đoán thường cần hai kết quả xét nghiệm bất thường: có thể là hai xét nghiệm riêng hoặc hai lần đo. Bác sĩ quyết định cách xác nhận dựa vào bối cảnh lâm sàng.",
+    "topics": [
+      "chan_doan",
+      "xet_nghiem"
+    ],
+    "source": "ADA Standards of Care 2026, Section 2",
+    "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+    "section": "Confirming the Diagnosis"
+  },
+  {
+    "id": "CDC-01",
+    "title": "HbA1c phản ánh đường huyết trung bình",
+    "text": "Theo CDC, xét nghiệm HbA1c phản ánh đường huyết trung bình trong khoảng 2 đến 3 tháng gần đây. Một số tình trạng y khoa có thể ảnh hưởng độ chính xác của kết quả HbA1c, vì vậy cần trao đổi với bác sĩ.",
+    "topics": [
+      "hba1c",
+      "xet_nghiem"
+    ],
+    "source": "CDC – Diabetes Testing",
+    "url": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+    "section": "A1C Test"
+  },
+  {
+    "id": "CDC-02",
+    "title": "Ý nghĩa xét nghiệm đường huyết lúc đói",
+    "text": "Theo CDC, xét nghiệm đường huyết lúc đói yêu cầu nhịn ăn qua đêm. Kết quả đường huyết lúc đói 99 mg/dL hoặc thấp hơn được mô tả là bình thường; 100–125 mg/dL là tiền tiểu đường; từ 126 mg/dL có thể thuộc ngưỡng tiểu đường nếu điều kiện xét nghiệm phù hợp.",
+    "topics": [
+      "duong_huyet",
+      "xet_nghiem"
+    ],
+    "source": "CDC – Diabetes Testing",
+    "url": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+    "section": "Fasting Blood Sugar Test"
+  },
+  {
+    "id": "WHO26-01",
+    "title": "Tiểu đường là gì?",
+    "text": "WHO mô tả tiểu đường là tình trạng cơ thể không điều hòa glucose máu hiệu quả do không tạo đủ insulin hoặc không sử dụng insulin hiệu quả. Đường huyết cao kéo dài có thể làm tổn thương tim, thận, mắt, thần kinh và mạch máu.",
+    "topics": [
+      "tong_quan",
+      "bien_chung"
+    ],
+    "source": "WHO – Diabetes, Q&A (01/09/2026)",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/diabetes",
+    "section": "What is diabetes?"
+  },
+  {
+    "id": "WHO26-02",
+    "title": "Triệu chứng thường gặp",
+    "text": "Theo WHO, triệu chứng tiểu đường có thể gồm khát nhiều, tiểu nhiều, mệt mỏi, nhìn mờ, sụt cân không rõ nguyên nhân. Một số người mắc tiểu đường tuýp 2 có triệu chứng rất nhẹ hoặc không biểu hiện rõ; không thể xác định bệnh chỉ qua mô tả triệu chứng.",
+    "topics": [
+      "trieu_chung",
+      "tong_quan"
+    ],
+    "source": "WHO – Diabetes, Q&A (01/09/2026)",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/diabetes",
+    "section": "Symptoms"
+  },
+  {
+    "id": "WHO26-03",
+    "title": "Các loại tiểu đường",
+    "text": "WHO phân biệt tiểu đường tuýp 1, tiểu đường tuýp 2 và tiểu đường thai kỳ. Các loại bệnh có cơ chế và quy trình chẩn đoán, theo dõi khác nhau; ứng dụng này không phân biệt loại bệnh.",
+    "topics": [
+      "tong_quan",
+      "loai_benh"
+    ],
+    "source": "WHO – Diabetes, Q&A (01/09/2026)",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/diabetes",
+    "section": "Types"
+  },
+  {
+    "id": "NIDDK-01",
+    "title": "Yếu tố nguy cơ tiểu đường tuýp 2",
+    "text": "NIDDK nêu các yếu tố nguy cơ tiểu đường tuýp 2 gồm tuổi tăng, tiền sử gia đình, thừa cân hoặc béo phì, ít hoạt động thể lực và tình trạng tiền tiểu đường. Có yếu tố nguy cơ không đồng nghĩa chắc chắn mắc bệnh.",
+    "topics": [
+      "nguy_co",
+      "tuoi",
+      "bmi",
+      "gia_dinh",
+      "van_dong"
+    ],
+    "source": "NIDDK – Risk Factors for Type 2 Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes",
+    "section": "Risk Factors"
+  },
+  {
+    "id": "NIDDK-02",
+    "title": "Vai trò vận động thể lực",
+    "text": "NIDDK cho biết duy trì hoạt động thể lực và cân nặng phù hợp có thể hỗ trợ giảm nguy cơ tiểu đường tuýp 2 trong một số nhóm đối tượng. Chương trình tập luyện phù hợp nên cân nhắc sức khỏe và lời khuyên chuyên môn.",
+    "topics": [
+      "van_dong",
+      "du_phong",
+      "bmi"
+    ],
+    "source": "NIDDK – Diabetes Overview",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview",
+    "section": "Prevention"
+  },
+  {
+    "id": "NIDDK-03",
+    "title": "Tiền sử gia đình",
+    "text": "Theo NIDDK, có cha mẹ hoặc anh chị em ruột mắc tiểu đường là một yếu tố nguy cơ đối với tiểu đường tuýp 2. Đây chỉ là một yếu tố trong tổng hợp nhiều yếu tố, không thể dùng đơn lẻ để kết luận bệnh.",
+    "topics": [
+      "gia_dinh",
+      "nguy_co"
+    ],
+    "source": "NIDDK – Risk Factors for Type 2 Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes",
+    "section": "Family History"
+  },
+  {
+    "id": "NIDDK-04",
+    "title": "BMI và nguy cơ",
+    "text": "Theo NIDDK, tình trạng thừa cân và béo phì có liên quan nguy cơ tiểu đường tuýp 2; BMI là một chỉ số gợi ý nhưng không phản ánh đầy đủ sức khỏe của một người. Không nên suy ra chẩn đoán từ BMI đơn lẻ.",
+    "topics": [
+      "bmi",
+      "nguy_co"
+    ],
+    "source": "NIDDK – Risk Factors for Type 2 Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes",
+    "section": "Weight"
+  },
+  {
+    "id": "NIDDK-05",
+    "title": "Người nào nên trao đổi với bác sĩ?",
+    "text": "NIDDK khuyến nghị người có yếu tố nguy cơ nên trao đổi với chuyên gia y tế về việc sàng lọc phù hợp. Quyết định xét nghiệm tùy thuộc độ tuổi, tình trạng sức khỏe và yếu tố nguy cơ cụ thể.",
+    "topics": [
+      "tam_soat",
+      "nguy_co",
+      "xet_nghiem",
+      "du_phong"
+    ],
+    "source": "NIDDK – Diabetes Tests & Diagnosis",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+    "section": "Testing"
+  },
+  {
+    "id": "NIDDK-06",
+    "title": "Giá trị xét nghiệm không nói lên loại bệnh",
+    "text": "Theo NIDDK, xét nghiệm đường huyết hoặc HbA1c có thể hỗ trợ xác định tình trạng tăng đường huyết nhưng không tự xác định được bệnh thuộc tiểu đường tuýp 1, tuýp 2 hay dạng hiếm. Việc phân biệt loại bệnh cần đánh giá bổ sung.",
+    "topics": [
+      "loai_benh",
+      "xet_nghiem",
+      "chan_doan"
+    ],
+    "source": "NIDDK – Diabetes Tests & Diagnosis",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+    "section": "Diabetes Type"
+  },
+  {
+    "id": "WHO26-04",
+    "title": "Biến chứng và tầm quan trọng của theo dõi",
+    "text": "WHO nêu tăng glucose kéo dài có thể tác động đến hệ tim mạch, mắt, thận và thần kinh. Theo dõi và quản lý bệnh cần phối hợp cùng nhân viên y tế; một trợ lý AI không thể thay thế quyết định điều trị.",
+    "topics": [
+      "bien_chung",
+      "theo_doi"
+    ],
+    "source": "WHO – Diabetes, Q&A (01/09/2026)",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/diabetes",
+    "section": "Complications"
+  },
+  {
+    "id": "CDC-03",
+    "title": "Tầm quan trọng của thảo luận kết quả",
+    "text": "CDC nhấn mạnh sau khi có kết quả xét nghiệm cho thấy tiền tiểu đường hoặc tiểu đường, người bệnh nên trao đổi với nhân viên y tế để lập kế hoạch chăm sóc và theo dõi phù hợp, không tự điều chỉnh điều trị dựa vào thông tin trực tuyến.",
+    "topics": [
+      "theo_doi",
+      "xet_nghiem"
+    ],
+    "source": "CDC – Diabetes Testing",
+    "url": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+    "section": "After a Diagnosis"
+  },
+  {
+    "id": "ADA26-05",
+    "title": "Lưu ý khi sử dụng HbA1c",
+    "text": "Theo ADA 2026, một số tình trạng làm thay đổi mối quan hệ giữa HbA1c và glucose có thể khiến HbA1c không phù hợp để chẩn đoán. Trong hoàn cảnh đó chuyên gia y tế cần chọn xét nghiệm thích hợp.",
+    "topics": [
+      "hba1c",
+      "chan_doan",
+      "xet_nghiem"
+    ],
+    "source": "ADA Standards of Care 2026, Section 2",
+    "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+    "section": "Limitations of A1C"
+  },
+  {
+    "id": "WHO26-05",
+    "title": "Dinh dưỡng và quản lý bệnh",
+    "text": "Tư vấn về ăn uống và lối sống cho người có nguy cơ hoặc mắc tiểu đường nên được cá thể hóa theo tình trạng sức khỏe; hệ thống chỉ cung cấp định hướng thông tin và khuyến nghị hỏi nhân viên y tế, không xây dựng thực đơn điều trị.",
+    "topics": [
+      "dinh_duong",
+      "du_phong",
+      "theo_doi"
+    ],
+    "source": "WHO – Diabetes, Q&A (01/09/2026)",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/diabetes",
+    "section": "Prevention and Care"
+  },
+  {
+    "id": "CDC-04",
+    "title": "HbA1c và tình trạng thai kỳ",
+    "text": "Trong thai kỳ, tiêu chuẩn và quy trình sàng lọc tiểu đường thai kỳ khác so với đối tượng người lớn không mang thai. Công cụ ứng dụng này không áp dụng cho phụ nữ mang thai và không nên dùng để đánh giá tiểu đường thai kỳ.",
+    "topics": [
+      "loai_benh",
+      "hba1c",
+      "xet_nghiem"
+    ],
+    "source": "CDC – Diabetes Testing",
+    "url": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+    "section": "Gestational Diabetes"
+  },
+  {
+    "id": "BYT20-01",
+    "title": "Tiêu chuẩn chẩn đoán của Bộ Y tế",
+    "text": "Theo Bộ Y tế (2020), đái tháo đường được chẩn đoán khi có một trong các tiêu chí: glucose huyết tương lúc đói từ 7 mmol/L (126 mg/dL); glucose sau 2 giờ làm nghiệm pháp dung nạp 75 g từ 11,1 mmol/L (200 mg/dL); HbA1c từ 6,5%; hoặc có triệu chứng kinh điển kèm glucose bất kỳ từ 11,1 mmol/L. Ba tiêu chí đầu cần hai kết quả vượt ngưỡng để xác định.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=11",
+    "section": "Trang 11 (tệp PDF)",
+    "topics": [
+      "chan_doan",
+      "xet_nghiem",
+      "duong_huyet",
+      "hba1c"
+    ]
+  },
+  {
+    "id": "BYT20-02",
+    "title": "Ai nên xét nghiệm tầm soát tại Việt Nam?",
+    "text": "Bộ Y tế khuyến cáo xét nghiệm tầm soát cho mọi người từ 45 tuổi trở lên, và cho người trưởng thành ở bất kỳ tuổi nào có BMI từ 23 kg/m² kèm yếu tố nguy cơ như người thân ruột thịt mắc bệnh, tăng huyết áp, rối loạn mỡ máu, buồng trứng đa nang hoặc ít vận động. Nếu kết quả bình thường, nên xét nghiệm lại sau 1–3 năm hoặc sớm hơn tùy nguy cơ.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=11",
+    "section": "Trang 11 (tệp PDF)",
+    "topics": [
+      "tam_soat",
+      "xet_nghiem",
+      "nguy_co",
+      "bmi",
+      "gia_dinh",
+      "tuoi"
+    ]
+  },
+  {
+    "id": "BYT20-03",
+    "title": "Thời điểm tầm soát tiểu đường thai kỳ",
+    "text": "Theo Bộ Y tế, thai phụ chưa được chẩn đoán trước đó nên xét nghiệm tiểu đường thai kỳ ở tuần thứ 24 đến 28. Người có yếu tố nguy cơ cần được xét nghiệm ngay lần khám thai đầu tiên. Sau sinh 4–12 tuần nên xét nghiệm lại, và người từng bị tiểu đường thai kỳ nên kiểm tra định kỳ ít nhất mỗi 1–3 năm.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=12",
+    "section": "Trang 12 (tệp PDF)",
+    "topics": [
+      "thai_ky",
+      "loai_benh",
+      "xet_nghiem"
+    ]
+  },
+  {
+    "id": "BYT20-04",
+    "title": "Vận động phù hợp cho người bệnh",
+    "text": "Hướng dẫn của Bộ Y tế gợi ý người tiểu đường tuýp 2 đi bộ tổng cộng 150 phút mỗi tuần, hoặc 30 phút mỗi ngày, không nghỉ tập quá 2 ngày liên tiếp và tập kháng lực 2–3 lần mỗi tuần. Có thể chia nhỏ, ví dụ đi bộ 10–15 phút sau mỗi bữa ăn, và nên đứng dậy đi lại sau mỗi 20–30 phút ngồi.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=30",
+    "section": "Trang 30 (tệp PDF)",
+    "topics": [
+      "van_dong",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "BYT20-05",
+    "title": "Trái cây và nước ngọt cho người tiểu đường",
+    "text": "Theo Bộ Y tế, người tiểu đường nên ăn trái cây nguyên miếng thay vì uống nước ép, vì nước ép mất chất xơ nên đường được hấp thu nhanh hơn. Nên chọn loại có chỉ số đường huyết thấp như ổi, lê, táo, cam; ăn vừa phải chuối, đu đủ; hạn chế dưa hấu, vải, nhãn, xoài.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=33",
+    "section": "Trang 33 (tệp PDF)",
+    "topics": [
+      "dinh_duong",
+      "duong_huyet"
+    ]
+  },
+  {
+    "id": "BYT20-06",
+    "title": "Muối và rượu bia trong chế độ ăn",
+    "text": "Bộ Y tế khuyên người tiểu đường ăn nhạt tương đối, dưới 5 g muối mỗi ngày, hạn chế dưa muối, cà muối, mì tôm, xúc xích. Rượu bia có nguy cơ làm hạ đường huyết; nếu uống thì không quá 1–2 đơn vị. Người có tăng huyết áp hoặc suy thận nên hỏi bác sĩ hoặc chuyên gia dinh dưỡng.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=33",
+    "section": "Trang 33 (tệp PDF)",
+    "topics": [
+      "dinh_duong",
+      "ha_duong_huyet"
+    ]
+  },
+  {
+    "id": "BYT20-07",
+    "title": "Cân nặng và vòng eo hợp lý",
+    "text": "Theo Bộ Y tế, người bệnh thừa cân, béo phì nên giảm 5–10% trọng lượng cơ thể trong 3–6 tháng, giảm từ từ chứ không đột ngột. Mục tiêu vòng eo là dưới 80 cm ở nữ và dưới 90 cm ở nam.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=30",
+    "section": "Trang 30 (tệp PDF)",
+    "topics": [
+      "bmi",
+      "dinh_duong",
+      "du_phong"
+    ]
+  },
+  {
+    "id": "BYT20-08",
+    "title": "Khám bàn chân định kỳ",
+    "text": "Bộ Y tế yêu cầu kiểm tra bàn chân của người tiểu đường ở mỗi lần khám bệnh và đánh giá toàn diện ít nhất mỗi năm một lần để phát hiện nguy cơ loét và cắt cụt chi. Dấu hiệu thường gặp gồm mất cảm giác, đau chân về đêm, chân lạnh, da khô nứt nẻ, chai chân.",
+    "source": "Bộ Y tế – Quyết định 5481/QĐ-BYT (2020), Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+    "url": "https://benhviendakhoabaria.vn/sites/default/files/files/tin-tuc/5481_dai_thao_duong_type_2.pdf#page=53",
+    "section": "Trang 53 (tệp PDF)",
+    "topics": [
+      "ban_chan",
+      "bien_chung",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "NIDDK-07",
+    "title": "Hạ đường huyết là gì và biểu hiện ra sao?",
+    "text": "Theo NIDDK, với nhiều người tiểu đường, hạ đường huyết là khi đường huyết dưới 70 mg/dL (3,9 mmol/L). Biểu hiện có thể gồm run tay, đói, mệt, chóng mặt, lú lẫn, cáu gắt, tim đập nhanh, đau đầu. Trường hợp nặng có thể co giật hoặc mất ý thức và cần xử trí ngay.",
+    "source": "NIDDK – Low Blood Glucose (Hypoglycemia)",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+    "section": "Symptoms",
+    "topics": [
+      "ha_duong_huyet",
+      "trieu_chung",
+      "duong_huyet"
+    ]
+  },
+  {
+    "id": "NIDDK-08",
+    "title": "Cần làm gì khi bị hạ đường huyết?",
+    "text": "Theo NIDDK, khi đường huyết dưới 70 mg/dL mà người bệnh còn tỉnh và nuốt được, có thể dùng khoảng 15–20 g đường hấp thu nhanh, ví dụ nửa cốc nước trái cây hoặc một thìa canh đường, chờ 15 phút rồi đo lại và lặp lại nếu vẫn thấp. Người bất tỉnh hoặc co giật cần được gọi cấp cứu ngay, không cho ăn uống.",
+    "source": "NIDDK – Low Blood Glucose (Hypoglycemia)",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+    "section": "Treatment",
+    "topics": [
+      "ha_duong_huyet",
+      "xu_tri",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "NIDDK-09",
+    "title": "Ai dễ bị hạ đường huyết?",
+    "text": "NIDDK cho biết hạ đường huyết thường gặp hơn ở người tiểu đường tuýp 1, người dùng insulin hoặc một số thuốc tiểu đường, người từ 65 tuổi, người từng bị hạ đường huyết hoặc có bệnh thận, bệnh tim. Bỏ bữa, nhịn ăn, vận động nhiều hơn thường lệ và uống rượu khi đói cũng có thể gây hạ đường huyết.",
+    "source": "NIDDK – Low Blood Glucose (Hypoglycemia)",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+    "section": "Risk and Causes",
+    "topics": [
+      "ha_duong_huyet",
+      "nguy_co"
+    ]
+  },
+  {
+    "id": "NIDDK-10",
+    "title": "Chăm sóc bàn chân hằng ngày",
+    "text": "NIDDK khuyên người tiểu đường kiểm tra bàn chân mỗi ngày để tìm vết cắt, phồng rộp, đỏ, sưng; rửa chân bằng nước ấm, không ngâm chân; lau khô kẽ ngón; cắt móng thẳng; luôn đi giày và tất, không đi chân trần kể cả trong nhà. Không tự cắt chai chân.",
+    "source": "NIDDK – Diabetes & Foot Problems",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+    "section": "Foot care",
+    "topics": [
+      "ban_chan",
+      "theo_doi",
+      "bien_chung"
+    ]
+  },
+  {
+    "id": "NIDDK-11",
+    "title": "Khi nào cần đi khám bàn chân ngay?",
+    "text": "Theo NIDDK, cần liên hệ nhân viên y tế ngay nếu vết cắt, phồng rộp hoặc bầm ở chân không bắt đầu lành sau vài ngày; da chân đỏ, nóng hoặc đau; vết chai có máu khô bên trong; hoặc vùng nhiễm trùng chuyển đen và có mùi.",
+    "source": "NIDDK – Diabetes & Foot Problems",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+    "section": "When to see a provider",
+    "topics": [
+      "ban_chan",
+      "xu_tri",
+      "trieu_chung",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "NIDDK-12",
+    "title": "Biến chứng mắt",
+    "text": "Theo NIDDK, bệnh mắt do tiểu đường gồm bệnh võng mạc, phù hoàng điểm, đục thủy tinh thể và tăng nhãn áp, có thể dẫn đến mù lòa. Giai đoạn đầu thường không có triệu chứng; khi có thể gồm nhìn mờ, thấy đốm đen, vùng tối hoặc ánh chớp. Phần lớn người bệnh nên khám mắt có giãn đồng tử mỗi năm một lần.",
+    "source": "NIDDK – Diabetic Eye Disease",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease",
+    "section": "Symptoms and exams",
+    "topics": [
+      "bien_chung",
+      "theo_doi",
+      "trieu_chung"
+    ]
+  },
+  {
+    "id": "NIDDK-13",
+    "title": "Biến chứng thận",
+    "text": "Theo NIDDK, khoảng một phần ba người trưởng thành mắc tiểu đường có bệnh thận. Tổn thương thận thường tiến triển chậm qua nhiều năm. Đường huyết cao, huyết áp cao, hút thuốc, ăn mặn và thời gian mắc bệnh dài làm tăng nguy cơ; kiểm soát đường huyết và huyết áp giúp phòng ngừa hoặc làm chậm.",
+    "source": "NIDDK – Diabetic Kidney Disease",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease",
+    "section": "Overview",
+    "topics": [
+      "bien_chung",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "NIDDK-14",
+    "title": "Biến chứng tim mạch và đột quỵ",
+    "text": "Theo NIDDK, người trưởng thành mắc tiểu đường có khả năng mắc bệnh tim hoặc đột quỵ cao gần gấp đôi người không mắc. Đau tức ngực, khó thở, yếu hoặc tê đột ngột một bên cơ thể, lú lẫn hoặc khó nói là dấu hiệu cảnh báo cần gọi cấp cứu ngay.",
+    "source": "NIDDK – Diabetes, Heart Disease, & Stroke",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke",
+    "section": "Overview",
+    "topics": [
+      "bien_chung",
+      "xu_tri",
+      "nguy_co"
+    ]
+  },
+  {
+    "id": "NIDDK-15",
+    "title": "Biến chứng thần kinh",
+    "text": "Theo NIDDK, có đến một nửa số người tiểu đường bị bệnh thần kinh ngoại biên. Bệnh có thể làm mất cảm giác ở bàn chân nên người bệnh không nhận ra vết thương, dẫn đến loét và nhiễm trùng. Tổn thương thần kinh tự chủ còn ảnh hưởng nhịp tim, huyết áp, tiêu hóa và khả năng nhận biết hạ đường huyết.",
+    "source": "NIDDK – What Is Diabetic Neuropathy?",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy",
+    "section": "Overview",
+    "topics": [
+      "bien_chung",
+      "ban_chan"
+    ]
+  },
+  {
+    "id": "NIDDK-16",
+    "title": "Bệnh răng nướu",
+    "text": "Theo NIDDK, tiểu đường có thể làm giảm nước bọt và tăng lượng đường trong nước bọt, khiến sâu răng và bệnh nướu dễ xảy ra hơn. Nên giữ đường huyết trong mục tiêu, vệ sinh răng miệng hằng ngày và khám nha khoa định kỳ.",
+    "source": "NIDDK – Diabetes, Gum Disease, & Other Dental Problems",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/gum-disease-dental-problems",
+    "section": "Overview",
+    "topics": [
+      "bien_chung",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "NIDDK-17",
+    "title": "Triệu chứng và nguyên nhân tiểu đường thai kỳ",
+    "text": "Theo NIDDK, tiểu đường thai kỳ thường không có triệu chứng; nếu có thì nhẹ, như khát hơn hoặc đi tiểu nhiều hơn. Bệnh xảy ra khi cơ thể không tạo đủ insulin cần thêm trong thai kỳ. Thừa cân, béo phì, tăng cân quá nhiều khi mang thai và tiền sử gia đình có liên quan đến bệnh.",
+    "source": "NIDDK – Symptoms & Causes of Gestational Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/symptoms-causes",
+    "section": "Symptoms and Causes",
+    "topics": [
+      "thai_ky",
+      "loai_benh",
+      "trieu_chung",
+      "nguy_co"
+    ]
+  },
+  {
+    "id": "NIDDK-18",
+    "title": "Sau khi bị tiểu đường thai kỳ",
+    "text": "Theo NIDDK, tiểu đường thai kỳ thường hết sau sinh nhưng người mẹ vẫn có nguy cơ cao hơn mắc tiểu đường tuýp 2 trong 5–10 năm sau. Nên xét nghiệm lại sau sinh, sau đó kiểm tra định kỳ mỗi 3 năm nếu bình thường, đồng thời vận động và ăn uống lành mạnh.",
+    "source": "NIDDK – Preventing Type 2 Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes",
+    "section": "After gestational diabetes",
+    "topics": [
+      "thai_ky",
+      "du_phong",
+      "nguy_co"
+    ]
+  },
+  {
+    "id": "NIDDK-19",
+    "title": "Phòng ngừa tiểu đường tuýp 2",
+    "text": "NIDDK dẫn chương trình phòng ngừa tiểu đường (DPP) cho thấy có thể phòng hoặc làm chậm tiểu đường tuýp 2 bằng cách giảm 5–7% cân nặng ban đầu, vận động ít nhất 30 phút mỗi ngày trong 5 ngày một tuần, ăn khẩu phần nhỏ hơn và uống nước lọc thay đồ uống có đường.",
+    "source": "NIDDK – Preventing Type 2 Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes",
+    "section": "Lower your chances",
+    "topics": [
+      "du_phong",
+      "van_dong",
+      "dinh_duong",
+      "bmi"
+    ]
+  },
+  {
+    "id": "NIDDK-20",
+    "title": "Phương pháp chia đĩa ăn",
+    "text": "NIDDK giới thiệu phương pháp chia đĩa: nửa đĩa là rau không chứa tinh bột như rau lá xanh, đậu que, cà rốt; một phần tư là thực phẩm tinh bột nhiều chất xơ như gạo lứt, ngũ cốc nguyên hạt, đậu; một phần tư là đạm như thịt nạc, cá, đậu phụ. Nên chọn đồ uống ít hoặc không thêm đường.",
+    "source": "NIDDK – Healthy Living with Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "section": "Plate method",
+    "topics": [
+      "dinh_duong",
+      "duong_huyet"
+    ]
+  },
+  {
+    "id": "NIDDK-21",
+    "title": "Hút thuốc và tiểu đường",
+    "text": "Theo NIDDK, cả tiểu đường và hút thuốc, kể cả thuốc lá điện tử, đều làm hẹp mạch máu. Hút thuốc làm tăng nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi. Hút thuốc thụ động cũng có hại cho người sống cùng.",
+    "source": "NIDDK – Healthy Living with Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "section": "Quit smoking",
+    "topics": [
+      "hut_thuoc",
+      "nguy_co",
+      "bien_chung"
+    ]
+  },
+  {
+    "id": "NIDDK-22",
+    "title": "Sức khỏe tinh thần của người bệnh",
+    "text": "NIDDK cho biết cảm giác căng thẳng, buồn hoặc tức giận khá phổ biến ở người tiểu đường, và người mắc bệnh mạn tính có thể bị lo âu hoặc trầm cảm. Nên tìm cách giảm căng thẳng lành mạnh và nhờ đội ngũ y tế hoặc chuyên gia tâm lý hỗ trợ.",
+    "source": "NIDDK – Healthy Living with Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "section": "Mental health",
+    "topics": [
+      "tinh_than",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "NIDDK-23",
+    "title": "Vận động an toàn",
+    "text": "Theo NIDDK, vận động thường làm giảm đường huyết và tác dụng có thể kéo dài nhiều giờ. Người dùng insulin hoặc một số thuốc tiểu đường nên kiểm tra đường huyết trước, trong và ngay sau khi tập, uống đủ nước, đi giày phù hợp và hỏi bác sĩ về cách phòng hạ đường huyết.",
+    "source": "NIDDK – Healthy Living with Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "section": "Stay safe during physical activity",
+    "topics": [
+      "van_dong",
+      "ha_duong_huyet"
+    ]
+  },
+  {
+    "id": "NIDDK-24",
+    "title": "Đo đường huyết tại nhà",
+    "text": "Theo NIDDK, nhiều người tiểu đường hướng tới mức 80–130 mg/dL trước ăn và dưới 180 mg/dL khoảng 2 giờ sau khi bắt đầu ăn. Mục tiêu có thể khác tùy tuổi, thời gian mắc bệnh và bệnh kèm theo, nên cần thống nhất với bác sĩ. Có thể đo bằng máy đo đường huyết hoặc thiết bị theo dõi liên tục.",
+    "source": "NIDDK – Managing Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
+    "section": "Checking blood glucose",
+    "topics": [
+      "duong_huyet",
+      "theo_doi",
+      "xet_nghiem"
+    ]
+  },
+  {
+    "id": "NIDDK-25",
+    "title": "Nhiễm toan ceton",
+    "text": "Theo NIDDK, nhiễm toan ceton do tiểu đường là tình trạng cấp cứu. Dấu hiệu gồm rất mệt, khó thở, hơi thở có mùi trái cây và ngất. Tình trạng này thường gặp ở tiểu đường tuýp 1, nhưng một số người tuýp 2 cũng có thể mắc.",
+    "source": "NIDDK – Managing Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
+    "section": "Checking urine for ketones",
+    "topics": [
+      "bien_chung",
+      "xu_tri",
+      "trieu_chung"
+    ]
+  },
+  {
+    "id": "NIDDK-26",
+    "title": "Giấc ngủ và kiểm soát tiểu đường",
+    "text": "Theo NIDDK, ngủ đủ giấc có thể cải thiện tâm trạng, năng lượng và đường huyết. Phần lớn người trưởng thành nên ngủ khoảng 7–8 giờ mỗi đêm.",
+    "source": "NIDDK – Managing Diabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
+    "section": "Get enough sleep",
+    "topics": [
+      "giac_ngu",
+      "theo_doi"
+    ]
+  },
+  {
+    "id": "NIDDK-27",
+    "title": "Tiền tiểu đường là gì?",
+    "text": "Theo NIDDK, tiền tiểu đường là khi đường huyết cao hơn bình thường nhưng chưa đủ mức chẩn đoán tiểu đường: HbA1c 5,7–6,4% hoặc đường huyết lúc đói 100–125 mg/dL. Người bị tiền tiểu đường thường không có triệu chứng, nên cần xét nghiệm mới biết.",
+    "source": "NIDDK – Insulin Resistance & Prediabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
+    "section": "Overview",
+    "topics": [
+      "tien_tieu_duong",
+      "loai_benh",
+      "trieu_chung",
+      "xet_nghiem"
+    ]
+  },
+  {
+    "id": "NIDDK-28",
+    "title": "Tiền tiểu đường có đảo ngược được không?",
+    "text": "Theo NIDDK, không phải ai bị tiền tiểu đường cũng tiến triển thành tiểu đường tuýp 2. Ăn uống lành mạnh, vận động, kiểm soát cân nặng và ngủ đủ có thể giúp phòng ngừa hoặc đảo ngược. Ở người nguy cơ cao, giảm 5–7% cân nặng giúp giảm khả năng mắc bệnh.",
+    "source": "NIDDK – Insulin Resistance & Prediabetes",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
+    "section": "Prevent or reverse",
+    "topics": [
+      "tien_tieu_duong",
+      "du_phong",
+      "bmi"
+    ]
+  },
+  {
+    "id": "WHOVN-01",
+    "title": "Tiểu đường tại Việt Nam",
+    "text": "Theo WHO Việt Nam, điều tra quốc gia năm 2015 cho thấy 4,1% người Việt Nam từ 18 đến 69 tuổi mắc đái tháo đường, và chỉ 28,9% người mắc bệnh được quản lý. Đây là số liệu năm 2015 nên có thể khác hiện nay.",
+    "source": "WHO Việt Nam – Bệnh đái tháo đường",
+    "url": "https://www.who.int/vietnam/vi/health-topics/diabetes",
+    "section": "STEPS 2015",
+    "topics": [
+      "tong_quan",
+      "thong_ke"
+    ]
+  }
+]

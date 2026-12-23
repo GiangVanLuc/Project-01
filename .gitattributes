@@ -1,0 +1,6 @@
+*.csv -text
+*.sh text eol=lf
+*.bat text eol=crlf
+*.pt binary
+*.joblib binary
+*.db binary

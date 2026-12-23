@@ -1,0 +1,152 @@
+[
+ {
+  "src": "diabetes",
+  "rel": "HAS_SYMPTOM",
+  "dst": "nausea",
+  "reason": "Câu gốc nói về dấu hiệu nhồi máu cơ tim"
+ },
+ {
+  "src": "diabetes",
+  "rel": "HAS_RISK_FACTOR",
+  "dst": "family_history",
+  "reason": "Câu gốc nói về tiền sử gia đình suy thận, bệnh tim"
+ },
+ {
+  "src": "diabetes",
+  "rel": "HAS_RISK_FACTOR",
+  "dst": "depression",
+  "reason": "Trầm cảm được nêu là hệ quả, không phải nguy cơ"
+ },
+ {
+  "src": "diabetes",
+  "rel": "HAS_RISK_FACTOR",
+  "dst": "tobacco",
+  "reason": "Câu gốc nói hút thuốc làm nặng biến chứng ở người đã mắc bệnh"
+ },
+ {
+  "src": "diabetes",
+  "rel": "PREVENTED_BY",
+  "dst": "medicines",
+  "reason": "Câu gốc nói về phòng hạ đường huyết hoặc biến chứng, không phải phòng bệnh"
+ },
+ {
+  "src": "diabetes",
+  "rel": "PREVENTED_BY",
+  "dst": "physical_activity",
+  "reason": "Câu gốc nói về phòng hạ đường huyết hoặc biến chứng, không phải phòng bệnh"
+ },
+ {
+  "src": "diabetes",
+  "rel": "PREVENTED_BY",
+  "dst": "insulin_therapy",
+  "reason": "Câu gốc nói về phòng hạ đường huyết hoặc biến chứng, không phải phòng bệnh"
+ },
+ {
+  "src": "diabetes",
+  "rel": "PREVENTED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc nói về phòng hạ đường huyết hoặc biến chứng, không phải phòng bệnh"
+ },
+ {
+  "src": "diabetes",
+  "rel": "PREVENTED_BY",
+  "dst": "quit_smoking",
+  "reason": "Câu gốc nói về phòng biến chứng, không phải phòng bệnh"
+ },
+ {
+  "src": "diabetes",
+  "rel": "PREVENTED_BY",
+  "dst": "healthy_eating",
+  "reason": "Câu gốc nói về phòng biến chứng, không phải phòng bệnh"
+ },
+ {
+  "src": "dka",
+  "rel": "MANAGED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc nói về xét nghiệm ceton"
+ },
+ {
+  "src": "gestational",
+  "rel": "CAN_LEAD_TO",
+  "dst": "eye_disease",
+  "reason": "Nguồn nêu ngược lại: thường không gây bệnh mắt"
+ },
+ {
+  "src": "gestational",
+  "rel": "MANAGED_BY",
+  "dst": "insulin_therapy",
+  "reason": "Câu gốc nói về kháng insulin"
+ },
+ {
+  "src": "gestational",
+  "rel": "MANAGED_BY",
+  "dst": "medicines",
+  "reason": "Câu gốc nói về phòng tiểu đường tuýp 2 sau thai kỳ"
+ },
+ {
+  "src": "gestational",
+  "rel": "MANAGED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc nói về lịch khám mắt"
+ },
+ {
+  "src": "prediabetes",
+  "rel": "DIAGNOSED_OR_MONITORED_BY",
+  "dst": "bp_check",
+  "reason": "Câu gốc nói về thuốc hạ huyết áp"
+ },
+ {
+  "src": "prediabetes",
+  "rel": "HAS_RISK_FACTOR",
+  "dst": "cholesterol",
+  "reason": "Được nêu là vấn đề đi kèm hoặc hệ quả"
+ },
+ {
+  "src": "prediabetes",
+  "rel": "HAS_RISK_FACTOR",
+  "dst": "high_blood_pressure",
+  "reason": "Được nêu là vấn đề đi kèm hoặc hệ quả"
+ },
+ {
+  "src": "prediabetes",
+  "rel": "PREVENTED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc nói về phòng vấn đề sức khỏe khác"
+ },
+ {
+  "src": "type2",
+  "rel": "PREVENTED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc nói về phòng vấn đề sức khỏe khác"
+ },
+ {
+  "src": "type1",
+  "rel": "CAN_LEAD_TO",
+  "dst": "heart_disease",
+  "reason": "Câu gốc liệt kê người dễ bị hạ đường huyết"
+ },
+ {
+  "src": "type1",
+  "rel": "CAN_LEAD_TO",
+  "dst": "kidney_disease",
+  "reason": "Câu gốc liệt kê người dễ bị hạ đường huyết"
+ },
+ {
+  "src": "type1",
+  "rel": "MANAGED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc nói về xét nghiệm ceton"
+ },
+ {
+  "src": "type2",
+  "rel": "MANAGED_BY",
+  "dst": "healthy_eating",
+  "reason": "Câu gốc nói về phòng bệnh sau thai kỳ"
+ },
+ {
+  "src": "diabetes",
+  "rel": "DIAGNOSED_OR_MONITORED_BY",
+  "dst": "kidney_test",
+  "reason": "Câu gốc định nghĩa suy thận"
+ }
+]

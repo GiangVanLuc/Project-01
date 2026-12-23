@@ -1,0 +1,149 @@
+{
+ "summary": {
+  "questions": 12,
+  "k": 4,
+  "backend": "local",
+  "entity_linking_acc": 1.0,
+  "graphrag_coverage": 1.0,
+  "baseline_coverage": 0.083,
+  "translated_coverage": 0.631,
+  "translated_source_hit": 0.667,
+  "graphrag_source_hit": 1.0,
+  "baseline_source_hit": 0.167,
+  "avg_latency_ms": 23.2
+ },
+ "rows": [
+  {
+   "question": "Triệu chứng của tiểu đường tuýp 1 là gì?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 1.0,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 23
+  },
+  {
+   "question": "Các dấu hiệu thường gặp của bệnh tiểu đường?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 0.4,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 19
+  },
+  {
+   "question": "Yếu tố nguy cơ của tiểu đường tuýp 2 là gì?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 0.6,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 22
+  },
+  {
+   "question": "Bệnh tiểu đường gây ra những biến chứng gì?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 0.333,
+   "translated_source_hit": false,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": true,
+   "latency_ms": 20
+  },
+  {
+   "question": "Làm sao phòng ngừa tiểu đường tuýp 2?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 1.0,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 19
+  },
+  {
+   "question": "Khát nhiều và tiểu nhiều là dấu hiệu của bệnh gì?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 1.0,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 27
+  },
+  {
+   "question": "Nguyên nhân gây tiểu đường tuýp 1?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 0.0,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 29
+  },
+  {
+   "question": "Tiểu đường thai kỳ có những yếu tố nguy cơ nào?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 1.0,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 23
+  },
+  {
+   "question": "Nhiễm toan ceton DKA có triệu chứng gì?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 1.0,
+   "translated_coverage": 1.0,
+   "translated_source_hit": true,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": true,
+   "latency_ms": 23
+  },
+  {
+   "question": "Người bệnh tiểu đường cần theo dõi xét nghiệm gì?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 0.4,
+   "translated_source_hit": false,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 27
+  },
+  {
+   "question": "Kiểm soát bệnh tiểu đường tuýp 2 bằng cách nào?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 0.333,
+   "translated_source_hit": false,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 26
+  },
+  {
+   "question": "tieu duong co bien chung o than va mat khong?",
+   "entity_ok": true,
+   "graphrag_coverage": 1.0,
+   "baseline_coverage": 0.0,
+   "translated_coverage": 0.5,
+   "translated_source_hit": false,
+   "graphrag_source_hit": true,
+   "baseline_source_hit": false,
+   "latency_ms": 20
+  }
+ ]
+}

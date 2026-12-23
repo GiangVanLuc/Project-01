@@ -1,0 +1,1 @@
+Tai diabetes_012_health_indicators_BRFSS2015.csv tu https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators va chep vao thu muc nay. Dung file 3 lop, khong dung file binary.

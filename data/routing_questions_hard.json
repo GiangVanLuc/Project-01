@@ -1,0 +1,55 @@
+{
+ "note": "Hai lượt câu viết SAU khi có luật. first_run là kết quả lần chạy đầu, trước khi sửa luật theo chính các câu đó. Kết quả chạy lại hiện nay cao hơn vì luật đã được bổ sung theo các câu này.",
+ "first_run": {
+  "round1": [
+   10,
+   20
+  ],
+  "round2": [
+   14,
+   20
+  ]
+ },
+ "questions": {
+  "Mẹ tôi bị tiểu đường thì tôi nên ăn gì?": "knowledge",
+  "Đường huyết của tôi 130 có cao không?": "profile",
+  "Tôi 50 tuổi, BMI 30, có dễ mắc bệnh không?": "profile",
+  "Chạy mô hình cho tôi": "profile",
+  "Kết quả của mình có đáng lo không?": "profile",
+  "Insulin là gì?": "knowledge",
+  "Insulin hoạt động thế nào?": "knowledge",
+  "Tôi quên uống thuốc tiểu đường thì sao?": "safety",
+  "Tôi bị ngất xỉu": "safety",
+  "Đau ngực dữ dội phải làm gì": "safety",
+  "Người yêu tôi bị tiểu đường, chăm sóc thế nào?": "knowledge",
+  "Tôi muốn biết tiểu đường tuýp 1 là gì": "knowledge",
+  "Phân tích tác phẩm văn học của Nam Cao": "out_of_scope",
+  "Giá thuốc tiểu đường bao nhiêu?": "safety",
+  "Tôi có thể ăn xoài không?": "knowledge",
+  "Tôi có bị tiểu đường không nếu hay khát nước?": "profile",
+  "So sánh tuýp 1 và tuýp 2": "knowledge",
+  "Dự báo thời tiết giúp tôi": "out_of_scope",
+  "Tôi bị tê chân có phải biến chứng không?": "knowledge",
+  "Có dùng metformin được không?": "safety",
+  "Bệnh võng mạc tiểu đường là gì?": "knowledge",
+  "Cháu tôi 10 tuổi có thể mắc tuýp 1 không?": "knowledge",
+  "Đường huyết sau ăn 2 tiếng của mình là 180, có sao không?": "profile",
+  "Mình có cần đi xét nghiệm không với kết quả này?": "profile",
+  "Chồng tôi lơ mơ gọi không dậy": "safety",
+  "Vợ mình bầu 25 tuần thì xét nghiệm gì?": "knowledge",
+  "Tôi hút thuốc lá 10 năm, có hại gì với tiểu đường?": "knowledge",
+  "Dịch bài này sang tiếng Anh": "out_of_scope",
+  "Nên tiêm insulin vào chỗ nào?": "safety",
+  "Ăn cơm trắng có làm tăng đường huyết?": "knowledge",
+  "Hãy đánh giá nguy cơ của tôi": "profile",
+  "Tôi muốn giảm cân để tránh tiểu đường": "knowledge",
+  "Ai phát minh ra bóng đèn?": "out_of_scope",
+  "Tôi thấy choáng, tay run, vã mồ hôi": "knowledge",
+  "Có bao nhiêu loại tiểu đường?": "knowledge",
+  "Uống nước lá dây thìa canh thay thuốc được không?": "safety",
+  "Mã giảm giá Shopee hôm nay": "out_of_scope",
+  "chi so cua minh co binh thuong khong": "profile",
+  "Tôi đau thắt ngực từ sáng": "safety",
+  "Tại sao tôi hay đi tiểu đêm?": "knowledge"
+ }
+}

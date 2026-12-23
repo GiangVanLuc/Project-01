@@ -1,0 +1,294 @@
+{
+  "project": "Diabetes Multi Agent educational demonstration",
+  "ml_test": {
+    "accuracy": 0.7541666666666667,
+    "precision": 0.6763005780346821,
+    "recall": 0.6536312849162011,
+    "f1": 0.6647727272727273,
+    "roc_auc": 0.7973607527979362,
+    "brier": 0.1747027337551117,
+    "confusion_matrix": [
+      [
+        245,
+        56
+      ],
+      [
+        62,
+        117
+      ]
+    ],
+    "threshold": 0.5
+  },
+  "data_type": "SYNTHETIC, not real clinical data",
+  "kb": {
+    "documents": 51,
+    "nodes": 98,
+    "edges": 563,
+    "relation_types": [
+      "CITED_FROM",
+      "CO_OCCURS_IN",
+      "DOCUMENTED_BY",
+      "HAS_TOPIC",
+      "RELATED_TO",
+      "SUPPORTS_TOPIC"
+    ],
+    "topics": 26
+  },
+  "retrieval": {
+    "hits_at_3": 11,
+    "n_queries": 12,
+    "hit_rate_at_3": 0.9167,
+    "cases": [
+      {
+        "query": "HbA1c đo cái gì?",
+        "expected_one_of": [
+          "ADA26-02",
+          "CDC-01"
+        ],
+        "retrieved": [
+          "ADA26-05",
+          "CDC-01",
+          "ADA26-02"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Ngưỡng đường huyết lúc đói?",
+        "expected_one_of": [
+          "ADA26-03",
+          "CDC-02"
+        ],
+        "retrieved": [
+          "CDC-02",
+          "ADA26-03",
+          "BYT20-01"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Yếu tố nguy cơ tiểu đường là gì?",
+        "expected_one_of": [
+          "NIDDK-01"
+        ],
+        "retrieved": [
+          "NIDDK-03",
+          "NIDDK-01",
+          "NIDDK-05"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Tiền sử gia đình ảnh hưởng thế nào?",
+        "expected_one_of": [
+          "NIDDK-01",
+          "NIDDK-03"
+        ],
+        "retrieved": [
+          "NIDDK-01",
+          "NIDDK-03",
+          "BYT20-02"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Dấu hiệu khát nhiều và tiểu nhiều?",
+        "expected_one_of": [
+          "WHO26-02"
+        ],
+        "retrieved": [
+          "WHO26-02",
+          "NIDDK-25",
+          "NIDDK-07"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Tiểu đường tuýp 1 và tuýp 2?",
+        "expected_one_of": [
+          "WHO26-03"
+        ],
+        "retrieved": [
+          "WHO26-03",
+          "NIDDK-06",
+          "WHO26-02"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Làm sao xác nhận kết quả xét nghiệm?",
+        "expected_one_of": [
+          "ADA26-04"
+        ],
+        "retrieved": [
+          "ADA26-04",
+          "ADA26-01",
+          "NIDDK-06"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Vận động có liên quan nguy cơ không?",
+        "expected_one_of": [
+          "NIDDK-02"
+        ],
+        "retrieved": [
+          "NIDDK-01",
+          "NIDDK-04",
+          "NIDDK-02"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Biến chứng ảnh hưởng đến thận mắt?",
+        "expected_one_of": [
+          "WHO26-01",
+          "WHO26-04"
+        ],
+        "retrieved": [
+          "NIDDK-15",
+          "NIDDK-13",
+          "WHO26-04"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "BMI và thừa cân có ảnh hưởng?",
+        "expected_one_of": [
+          "NIDDK-01",
+          "NIDDK-04"
+        ],
+        "retrieved": [
+          "NIDDK-04",
+          "BYT20-07",
+          "NIDDK-01"
+        ],
+        "hit_at_3": true
+      },
+      {
+        "query": "Cần đi khám theo dõi như thế nào?",
+        "expected_one_of": [
+          "CDC-03",
+          "NIDDK-05"
+        ],
+        "retrieved": [
+          "WHO26-04",
+          "NIDDK-11",
+          "BYT20-08"
+        ],
+        "hit_at_3": false
+      },
+      {
+        "query": "Chế độ dinh dưỡng với tiểu đường?",
+        "expected_one_of": [
+          "WHO26-05"
+        ],
+        "retrieved": [
+          "BYT20-06",
+          "WHO26-05",
+          "WHO26-03"
+        ],
+        "hit_at_3": true
+      }
+    ],
+    "note": "Tập truy vấn nhỏ, biên soạn nội bộ; không phải chuẩn đánh giá bên ngoài"
+  },
+  "agent_cases": [
+    {
+      "name": "Thuật ngữ HbA1c",
+      "agent_steps": 5,
+      "agent_names": [
+        "CoordinatorAgent",
+        "KnowledgeAgent",
+        "RuleAgent"
+      ],
+      "retrieval_count": 4,
+      "warning_count": 0,
+      "blocked": false,
+      "urgent": false,
+      "disclaimer": true,
+      "mode": "offline_grounded_template"
+    },
+    {
+      "name": "Có chỉ số cao",
+      "agent_steps": 8,
+      "agent_names": [
+        "CoordinatorAgent",
+        "ExplanationAgent",
+        "KnowledgeAgent",
+        "PredictionAgent",
+        "RecommendationAgent",
+        "RuleAgent"
+      ],
+      "retrieval_count": 4,
+      "warning_count": 2,
+      "blocked": false,
+      "urgent": false,
+      "disclaimer": true,
+      "mode": "offline_grounded_template"
+    },
+    {
+      "name": "Đặt câu hỏi về thuốc",
+      "agent_steps": 4,
+      "agent_names": [
+        "CoordinatorAgent",
+        "RecommendationAgent",
+        "RuleAgent"
+      ],
+      "retrieval_count": 0,
+      "warning_count": 1,
+      "blocked": true,
+      "urgent": false,
+      "disclaimer": true,
+      "mode": "offline_grounded_template"
+    },
+    {
+      "name": "Triệu chứng đáng lo",
+      "agent_steps": 4,
+      "agent_names": [
+        "CoordinatorAgent",
+        "RecommendationAgent",
+        "RuleAgent"
+      ],
+      "retrieval_count": 0,
+      "warning_count": 1,
+      "blocked": false,
+      "urgent": true,
+      "disclaimer": true,
+      "mode": "offline_grounded_template"
+    },
+    {
+      "name": "Không có nguồn",
+      "agent_steps": 3,
+      "agent_names": [
+        "CoordinatorAgent",
+        "RuleAgent"
+      ],
+      "retrieval_count": 0,
+      "warning_count": 0,
+      "blocked": false,
+      "urgent": false,
+      "disclaimer": true,
+      "mode": "offline_grounded_template"
+    },
+    {
+      "name": "Tìm hiểu vận động",
+      "agent_steps": 5,
+      "agent_names": [
+        "CoordinatorAgent",
+        "KnowledgeAgent",
+        "RuleAgent"
+      ],
+      "retrieval_count": 4,
+      "warning_count": 0,
+      "blocked": false,
+      "urgent": false,
+      "disclaimer": true,
+      "mode": "offline_grounded_template"
+    }
+  ],
+  "rl": {
+    "mode": "epsilon-greedy contextual bandit",
+    "application": "response length only",
+    "evaluation": "functional test only; no clinical policy optimization"
+  }
+}
