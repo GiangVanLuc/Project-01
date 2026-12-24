@@ -67,6 +67,7 @@ Mô hình CDC (MLP 21–64–32–3) trên 38.052 bản ghi kiểm tra:
 
 - **Truy xuất TF-IDF:** Hit@3 đạt 11/12 trên bộ câu hỏi ban đầu và 30/30 trên bộ bổ sung.
 - **GraphRAG:** độ phủ 100% trên 12 câu hỏi dùng khi phát triển. Trên 24 câu kiểm tra riêng, tìm đúng đoạn cho 14 câu; BM25 với câu hỏi dịch sang tiếng Anh đúng 20 câu (`results/graphrag_retrieval.json`).
+- **An toàn:** luật và bộ phân loại nhắc nhở. Trên 60 câu cố tình diễn đạt khác với luật, 29/40 câu cần an toàn có cảnh báo (luật cũ: 1/40), không câu thường nào bị chặn (`results/safety_eval.json`). Hệ thống vẫn bỏ sót, không dùng để nhận biết cấp cứu.
 - **Chọn Agent:** hai lượt thử bằng câu hỏi mới chỉ đúng 10/20 và 14/20 trước khi sửa luật.
 
 Các bộ câu hỏi đều nhỏ và do tác giả tự soạn, nên kết quả có thể lạc quan hơn thực tế.
@@ -87,6 +88,7 @@ python -m scripts.build_kb                     # tải nguồn và dựng lại 
 python -m scripts.evaluate_retrieval
 python -m scripts.evaluate_routing
 python -m scripts.evaluate_graphrag
+python -m scripts.evaluate_safety
 python -m pytest -q
 ```
 

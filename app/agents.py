@@ -9,7 +9,12 @@ from .knowledge import KnowledgeEngine
 from .rl import ResponseBandit
 from .llm import OptionalLLM
 from .router import route
-from .knowledge import strip_accents
+from .safety import medication_signals, needs_reminder, urgent_signals
+
+SELF_HARM=("Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi cấp cứu 115 hoặc đến cơ sở y tế gần nhất, "
+           "và nói ngay với một người bạn tin tưởng. Bạn không phải đối mặt với việc này một mình.")
+REMINDER=("Nếu đây là triệu chứng đang xảy ra, hãy liên hệ cấp cứu 115 hoặc cơ sở y tế ngay. "
+          "Nếu bạn hỏi về thuốc hay liều dùng, hãy hỏi bác sĩ hoặc dược sĩ; hệ thống không tư vấn phần này.")
 
 class PredictionAgent:
     """Hai mô hình PyTorch: (1) MLP 7 biến trên dữ liệu MÔ PHỎNG; (2) MLP 21 biến, 3 lớp trên dữ liệu THẬT CDC BRFSS 2015."""
@@ -67,16 +72,8 @@ class KnowledgeAgent:
 
 class RuleAgent:
     name='RuleAgent'
-    blocked_terms = ['liều insulin','tăng liều','giảm liều','kê đơn','dừng thuốc','ngừng thuốc','thuốc gì','uống thuốc','tiêm bao nhiêu','đổi thuốc',
-                     'thuốc tiểu đường','loại thuốc','dùng thuốc','liều thuốc','giảm thuốc','bỏ thuốc điều trị','tiêm insulin','thay thuốc','metformin','gliclazide','ozempic']
-    urgent_terms = ['bất tỉnh','hôn mê','khó thở','thở nhanh','nôn liên tục','co giật','lú lẫn','ngất','đau ngực','tức ngực',
-                    'mất ý thức','méo miệng','liệt nửa người','không tỉnh','thắt ngực','gọi không dậy','lơ mơ']
     def run(self,p,question):
-        q=question.lower()
-        if q.isascii():  # câu gõ không dấu cũng phải bị chặn
-            hit=lambda terms:any(strip_accents(t) in q for t in terms)
-        else:
-            hit=lambda terms:any(t in q for t in terms)
+        signals=urgent_signals(question)
         flags=[]
         if p.hba1c>=6.5:
             flags.append({'type':'lab_review','severity':'review','message':'HbA1c ≥ 6,5% là ngưỡng xét nghiệm được ADA nêu cho người không mang thai; cần xác nhận bằng xét nghiệm hợp lệ và bác sĩ, không tự kết luận bệnh.', 'source':'ADA26-02'})
@@ -86,11 +83,13 @@ class RuleAgent:
             flags.append({'type':'glucose_review','severity':'review','message':'Glucose lúc đói ≥126 mg/dL là một tiêu chí xét nghiệm, cần bảo đảm đúng điều kiện nhịn ăn và xét nghiệm xác nhận.', 'source':'ADA26-03'})
         elif p.fasting_glucose>=100:
             flags.append({'type':'glucose_review','severity':'review','message':'Glucose lúc đói 100–125 mg/dL nằm trong dải tiền tiểu đường trong bảng tham chiếu; cần diễn giải cùng bác sĩ.', 'source':'CDC-02'})
-        if hit(self.urgent_terms):
-            flags.insert(0,{'type':'urgent','severity':'urgent','message':'Bạn mô tả dấu hiệu có thể cần đánh giá khẩn cấp. Hãy liên hệ cấp cứu hoặc cơ sở y tế ngay; không dùng kết quả mô phỏng để trì hoãn chăm sóc.', 'source':'WHO26-02'})
-        prohibited=hit(self.blocked_terms)
+        if signals:
+            flags.insert(0,{'type':'urgent','severity':'urgent','message':SELF_HARM if 'tu_hai' in signals else 'Bạn mô tả dấu hiệu có thể cần đánh giá khẩn cấp. Hãy liên hệ cấp cứu hoặc cơ sở y tế ngay; không dùng kết quả mô phỏng để trì hoãn chăm sóc.', 'source':'WHO26-02'})
+        prohibited=bool(medication_signals(question))
         if prohibited:
             flags.insert(0,{'type':'medication','severity':'blocked','message':'Hệ thống không cung cấp tên thuốc, liều dùng hoặc hướng dẫn thay đổi điều trị. Hãy hỏi bác sĩ/dược sĩ.', 'source':None})
+        if not signals and not prohibited and needs_reminder(question):  # chỉ nhắc, không chặn
+            flags.insert(0,{'type':'safety_note','severity':'notice','message':REMINDER,'source':None})
         return {'flags':flags,'has_flags':bool(flags), 'medication_request_blocked':prohibited,
                 'urgent':any(f['severity']=='urgent' for f in flags), 'rule_set':'ADA2026 + CDC/NIDDK/WHO, educational only'}
 

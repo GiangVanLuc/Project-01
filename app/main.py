@@ -9,6 +9,7 @@ from .db import init_db, db_summary, get_demo_patient, save_feedback
 from .agents import CoordinatorAgent
 from .knowledge import KnowledgeEngine
 from .rl import ResponseBandit
+from .safety import needs_reminder
 from .graphrag.api import router as graphrag_router
 
 app=FastAPI(title='Diabetes Multi-Agent Educational Demo',version='1.0.0',
@@ -33,6 +34,7 @@ def _warmup():
         try:
             w=workflow()
             w.knowledge._kg('Tiểu đường tuýp 2 có triệu chứng gì?')
+            needs_reminder('')  # học sẵn bộ phân loại an toàn
         except Exception:  # noqa: BLE001 — thiếu model thì /api/health sẽ báo lỗi
             pass
     threading.Thread(target=run,daemon=True).start()

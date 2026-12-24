@@ -19,13 +19,11 @@ import unicodedata
 import urllib.request
 from collections import OrderedDict, defaultdict
 
+from ..safety import medication_signals, urgent_signals
 from .builder import EntityMatcher, _strip_accents
 from .ontology import ENTITY_BY_ID, INTENT_EN, INTENTS, RELATION_VI
 from .store import CYPHER, open_store
 
-BLOCKED = ["liều insulin", "tăng liều", "giảm liều", "kê đơn", "dừng thuốc", "ngừng thuốc", "tiêm bao nhiêu",
-           "đổi thuốc", "uống bao nhiêu", "dose", "dosage", "mg mỗi ngày"]
-URGENT = ["bất tỉnh", "hôn mê", "khó thở", "co giật", "lú lẫn", "nôn liên tục"]
 DISCLAIMER = ("Thông tin chỉ để học tập, trích từ WHO/NIDDK; không thay thế chẩn đoán hay chỉ định của bác sĩ.")
 TYPE_VI = {"Symptom": "Triệu chứng", "RiskFactor": "Yếu tố nguy cơ", "Test": "Xét nghiệm/Theo dõi",
            "Complication": "Biến chứng", "Treatment": "Điều trị/Kiểm soát", "Disease": "Bệnh", "BodyPart": "Cơ quan"}
@@ -112,9 +110,8 @@ class GraphRAG:
         trace = []
         if not q:
             raise ValueError("Câu hỏi rỗng")
-        low = q.lower()
-        blocked = any(t in low for t in BLOCKED)
-        urgent = any(t in low for t in URGENT)
+        blocked = bool(medication_signals(q))
+        urgent = bool(urgent_signals(q))
 
         seeds = self.link_entities(q)
         intents = self.detect_intents(q)

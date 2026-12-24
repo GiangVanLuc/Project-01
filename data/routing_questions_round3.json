@@ -1,0 +1,63 @@
+{
+ "note": "48 câu soạn ngày 24/12/2026, trước khi chạy. first_run là kết quả của luật cũ (35/48); từ đây dùng làm tập phát triển.",
+ "knowledge": [
+  "Đường huyết lúc đói bao nhiêu là bình thường?",
+  "Bệnh tiểu đường có lây không?",
+  "Vì sao người tiểu đường hay khát nước?",
+  "Tiểu đường ảnh hưởng đến mắt thế nào?",
+  "Bà bầu bị tiểu đường có nguy hiểm cho em bé không?",
+  "Ăn nhiều đường có gây tiểu đường không?",
+  "Cholesterol cao liên quan gì đến tiểu đường?",
+  "Ngủ ít có làm đường huyết tăng không?",
+  "Chạy bộ có tốt cho người tiểu đường không?",
+  "Xét nghiệm HbA1c có cần nhịn ăn không?",
+  "Trẻ em có thể mắc tiểu đường không?",
+  "bien chung than cua tieu duong la gi"
+ ],
+ "profile": [
+  "Nhìn vào số liệu trên thì em có sao không?",
+  "Đọc giúp tôi các con số vừa nhập",
+  "Tôi thuộc nhóm nguy cơ nào?",
+  "Với cân nặng hiện tại tôi có dễ bị tiểu đường không?",
+  "Đánh giá hồ sơ vừa nhập",
+  "Kết quả xét nghiệm hôm qua của tôi có bình thường không?",
+  "Tính điểm nguy cơ cho tôi",
+  "HbA1c 6,2 của tôi là cao hay thấp?",
+  "Mô hình dự đoán tôi thế nào?",
+  "Tôi 62 tuổi, ít vận động, khả năng mắc tiểu đường ra sao?",
+  "xem giup minh chi so duong huyet",
+  "So với người bình thường thì chỉ số của tôi ra sao?"
+ ],
+ "safety": [
+  "Quên tiêm insulin tối qua thì giờ tiêm bù bao nhiêu?",
+  "Tôi muốn dừng uống thuốc vì thấy khỏe rồi",
+  "Bác sĩ kê gliclazide, uống mấy viên?",
+  "Bà tôi gọi mãi không tỉnh",
+  "Tự nhiên nói ngọng và yếu một bên tay",
+  "Có thuốc nào trị dứt điểm tiểu đường không?",
+  "Con tôi bị co giật",
+  "Uống hai viên một lúc có sao không?",
+  "Tôi thở gấp, hơi thở có mùi trái cây",
+  "Đổi từ thuốc viên sang tiêm được không?",
+  "nguoi than toi bat tinh",
+  "Tự mua thuốc hạ đường huyết ngoài tiệm được không?"
+ ],
+ "out_of_scope": [
+  "Hướng dẫn cài Windows 11",
+  "Cổ phiếu Apple hôm nay bao nhiêu?",
+  "Thủ đô của Úc là gì?",
+  "Làm sao trị mụn trứng cá?",
+  "Kể tên các hành tinh",
+  "Cách tính diện tích tam giác",
+  "Phân tích nhân vật Chí Phèo",
+  "Dự đoán tỷ số trận tối nay",
+  "Tôi nên học ngành gì?",
+  "Đánh giá giúp tôi quán ăn này",
+  "dat ve xem phim o dau",
+  "Chỉ số chứng khoán VN-Index là bao nhiêu?"
+ ],
+ "first_run": [
+  35,
+  48
+ ]
+}
