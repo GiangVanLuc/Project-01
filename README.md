@@ -101,4 +101,5 @@ models/    trọng số mô hình mô phỏng
 results/   trọng số, chỉ số và biểu đồ của các thực nghiệm
 scripts/   huấn luyện, đánh giá, dựng đồ thị
 tests/     kiểm thử tự động
+experiments/  thí nghiệm trong tiểu luận, xem experiments/README.md
 ```

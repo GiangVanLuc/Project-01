@@ -1,0 +1,21 @@
+{
+ "BM25": {
+  "threshold": 6.362,
+  "accepted_in_scope": 14,
+  "rejected_out_of_scope": 14
+ },
+ "TF-IDF theo từ": {
+  "threshold": 0.163,
+  "accepted_in_scope": 13,
+  "rejected_out_of_scope": 18
+ },
+ "TF-IDF theo ký tự": {
+  "threshold": 0.202,
+  "accepted_in_scope": 15,
+  "rejected_out_of_scope": 14
+ },
+ "Bộ lọc phạm vi": {
+  "accepted_in_scope": 20,
+  "rejected_out_of_scope": 20
+ }
+}

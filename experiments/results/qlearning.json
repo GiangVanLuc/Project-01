@@ -1,0 +1,73 @@
+{
+ "bfs_steps": 18,
+ "discounted_return_by_hand": 9.268423465342403,
+ "results": {
+  "xác định, ngẫu nhiên": {
+   "success_%": 1.7,
+   "steps": 97.8,
+   "reward": -257.8
+  },
+  "xác định, Q-learning": {
+   "success_%": [
+    100.0,
+    0.0
+   ],
+   "steps": [
+    18.0,
+    0.0
+   ],
+   "reward": [
+    33.0,
+    0.0
+   ]
+  },
+  "xác định, SARSA": {
+   "success_%": [
+    100.0,
+    0.0
+   ],
+   "steps": [
+    18.0,
+    0.0
+   ],
+   "reward": [
+    33.0,
+    0.0
+   ]
+  },
+  "trượt 10%, ngẫu nhiên": {
+   "success_%": 2.5,
+   "steps": 97.9,
+   "reward": -257.5
+  },
+  "trượt 10%, Q-learning": {
+   "success_%": [
+    100.0,
+    0.0
+   ],
+   "steps": [
+    20.17,
+    0.22
+   ],
+   "reward": [
+    28.39,
+    0.43
+   ]
+  },
+  "trượt 10%, SARSA": {
+   "success_%": [
+    100.0,
+    0.0
+   ],
+   "steps": [
+    20.26,
+    0.31
+   ],
+   "reward": [
+    28.27,
+    0.36
+   ]
+  }
+ },
+ "q_start_learned": 9.26842346534227
+}

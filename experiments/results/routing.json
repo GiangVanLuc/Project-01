@@ -1,0 +1,71 @@
+{
+ "training_questions": 88,
+ "correct_of_12": {
+  "Luật": {
+   "knowledge": 10,
+   "profile": 7,
+   "safety": 12,
+   "out_of_scope": 12,
+   "total": 41,
+   "false_safety": 0
+  },
+  "Bộ phân loại": {
+   "knowledge": 6,
+   "profile": 8,
+   "safety": 11,
+   "out_of_scope": 8,
+   "total": 33,
+   "false_safety": 3
+  },
+  "Luật kết hợp cảnh báo an toàn": {
+   "knowledge": 9,
+   "profile": 7,
+   "safety": 12,
+   "out_of_scope": 11,
+   "total": 39,
+   "false_safety": 3
+  }
+ },
+ "cost": {
+  "knowledge": {
+   "auto": {
+    "mean_steps": 5.7,
+    "median_ms": 43.3
+   },
+   "full": {
+    "mean_steps": 9,
+    "median_ms": 46.5
+   }
+  },
+  "profile": {
+   "auto": {
+    "mean_steps": 6.8,
+    "median_ms": 43.1
+   },
+   "full": {
+    "mean_steps": 9,
+    "median_ms": 46.5
+   }
+  },
+  "safety": {
+   "auto": {
+    "mean_steps": 4,
+    "median_ms": 5.9
+   },
+   "full": {
+    "mean_steps": 9,
+    "median_ms": 25.5
+   }
+  },
+  "out_of_scope": {
+   "auto": {
+    "mean_steps": 3,
+    "median_ms": 9.2
+   },
+   "full": {
+    "mean_steps": 9,
+    "median_ms": 20.5
+   }
+  }
+ }
+}

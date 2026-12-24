@@ -1,0 +1,38 @@
+{
+ "TF-IDF, tiếng Việt": {
+  "coverage_first_12": 0.083,
+  "coverage_second_12": 0.0,
+  "hit@4": "0/12",
+  "mrr": 0.0
+ },
+ "TF-IDF, dịch từ khóa": {
+  "coverage_first_12": 0.631,
+  "coverage_second_12": 0.452,
+  "hit@4": "4/12",
+  "mrr": 0.174
+ },
+ "TF-IDF, dịch cả câu": {
+  "coverage_first_12": 0.547,
+  "coverage_second_12": 0.676,
+  "hit@4": "12/12",
+  "mrr": 0.833
+ },
+ "BM25, dịch cả câu": {
+  "coverage_first_12": 0.575,
+  "coverage_second_12": 0.653,
+  "hit@4": "12/12",
+  "mrr": 0.847
+ },
+ "LSA 100 chiều, dịch cả câu": {
+  "coverage_first_12": 0.644,
+  "coverage_second_12": 0.574,
+  "hit@4": "11/12",
+  "mrr": 0.819
+ },
+ "GraphRAG, tiếng Việt": {
+  "coverage_first_12": 1.0,
+  "coverage_second_12": 0.544,
+  "hit@4": "7/12",
+  "mrr": 0.424
+ }
+}

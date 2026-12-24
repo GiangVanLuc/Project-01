@@ -1,0 +1,38 @@
+{
+ "TF-IDF, tiếng Việt": {
+  "complication": "0/16",
+  "general": "1/8",
+  "total": "1/24",
+  "mrr": 0.042
+ },
+ "TF-IDF, dịch từ khóa": {
+  "complication": "5/16",
+  "general": "2/8",
+  "total": "7/24",
+  "mrr": 0.191
+ },
+ "TF-IDF, dịch cả câu": {
+  "complication": "11/16",
+  "general": "7/8",
+  "total": "18/24",
+  "mrr": 0.538
+ },
+ "BM25, dịch cả câu": {
+  "complication": "12/16",
+  "general": "8/8",
+  "total": "20/24",
+  "mrr": 0.618
+ },
+ "LSA 100 chiều, dịch cả câu": {
+  "complication": "11/16",
+  "general": "6/8",
+  "total": "17/24",
+  "mrr": 0.514
+ },
+ "GraphRAG, tiếng Việt": {
+  "complication": "10/16",
+  "general": "4/8",
+  "total": "14/24",
+  "mrr": 0.399
+ }
+}
