@@ -13,7 +13,9 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import time
+import unicodedata
 import urllib.request
 from collections import OrderedDict, defaultdict
 
@@ -84,9 +86,24 @@ class GraphRAG:
 
     @staticmethod
     def detect_intents(question: str) -> list[str]:
-        q, qp = question.lower(), _strip_accents(question.lower())
-        return [rel for rel, kws in INTENTS.items()
-                if any(k in q or _strip_accents(k) in qp for k in kws)]
+        """So khớp theo từ trọn vẹn. Chỉ so dạng bỏ dấu khi câu hỏi viết không dấu: nếu không,
+        "do tiểu đường" và "đột quỵ" đều bị hiểu thành "đo"."""
+        q = unicodedata.normalize("NFC", question.lower())
+        plain = q == _strip_accents(q)
+
+        def hit(k):
+            if k.isascii() and " " not in k:                       # từ tiếng Anh: symptom → symptoms
+                return re.search(rf"(?<!\w){k}\w*", q)
+            if plain:
+                k = _strip_accents(k)
+                if len(k) <= 3:                                    # "do", "nga" quá nhập nhằng
+                    return None
+            return re.search(rf"(?<!\w){re.escape(k)}(?!\w)", q)
+        found = [rel for rel, kws in INTENTS.items() if any(hit(k) for k in kws)]
+        if "PREVENTED_BY" in found and hit("giảm nguy cơ"):        # hỏi cách giảm, không hỏi nguy cơ là gì
+            q = re.sub("giảm nguy cơ|giam nguy co", " ", q)
+            found = [rel for rel in found if rel == "PREVENTED_BY" or any(hit(k) for k in INTENTS[rel])]
+        return found
 
     # ------------------------------------------------------------------ main
     def ask(self, question: str, k: int = 4, use_llm: bool | None = None) -> dict:
@@ -109,6 +126,11 @@ class GraphRAG:
         seed_ids = [s["id"] for s in seeds]
         if not seed_ids and intents:
             seed_ids = ["diabetes"]                       # câu hỏi chung về tiểu đường
+        # Câu hỏi về một biến chứng cụ thể: bỏ 'diabetes' chung, giống cách làm với tuýp 1/tuýp 2
+        # (trừ khi đang hỏi tiểu đường gây ra biến chứng gì).
+        if "diabetes" in seed_ids and "CAN_LEAD_TO" not in intents \
+                and any(s["type"] == "Complication" for s in seeds):
+            seed_ids.remove("diabetes")
         trace.append({"step": "① Entity linking", "detail": [f"{s['surface']} → {s['id']} ({s['type']})" for s in seeds]
                       or (["(không có) → mặc định: diabetes"] if seed_ids else ["(không có)"])})
         trace.append({"step": "② Intent", "detail": intents or ["(tổng quát: mọi quan hệ)"]})
@@ -121,7 +143,8 @@ class GraphRAG:
 
         # ④ Query expansion
         exp_terms = [ENTITY_BY_ID[i]["name"] for i in seed_ids] + [INTENT_EN[i] for i in intents]
-        exp_terms += [ENTITY_BY_ID[f["dst"]]["name"] for f in facts[:6]]
+        if intents:                                       # chưa rõ ý định thì các quan hệ chỉ gây nhiễu
+            exp_terms += [ENTITY_BY_ID[f["dst"]]["name"] for f in facts[:6]]
         expanded = q + " " + " ".join(exp_terms)
         trace.append({"step": "④ Query expansion (VI→EN qua KG)", "detail": expanded})
 
@@ -180,21 +203,28 @@ class GraphRAG:
         return out
 
     def _retrieve_chunks(self, expanded, seed_ids, facts, k):
-        target = set(seed_ids) | {f["dst"] for f in facts[:8]} | {f["src"] for f in facts[:8]}
+        near = {f["dst"] for f in facts[:8]} | {f["src"] for f in facts[:8]}
+        near -= set(seed_ids)
         lex = {r["id"]: r["score"] for r in self.store.search_chunks(expanded, 40)}
         top = max(lex.values(), default=1) or 1
         lex = {i: v / top for i, v in lex.items()}                       # chuẩn hóa 0..1
-        ment = {r["id"]: r["hits"] for r in self.store.chunks_mentioning(list(target), 40)} if target else {}
+        limit = 400                                       # đủ để không cắt mất đoạn nhắc thực thể phổ biến
+        own = {r["id"]: r["hits"] for r in self.store.chunks_mentioning(list(seed_ids), limit)} if seed_ids else {}
+        ment = {r["id"]: r["hits"] for r in self.store.chunks_mentioning(list(near), limit)} if near else {}
         evid = defaultdict(float)
         for rank, f in enumerate(facts[:8]):
             for cid in f["evidence"]:
                 evid[cid] = max(evid[cid], 1 - rank * 0.08)
-        cand = set(lex) | set(ment) | set(evid)
+        cand = set(lex) | set(own) | set(ment) | set(evid)
         if not cand:
             return []
-        denom = max(len(target), 1)
-        scored = {c: 0.45 * lex.get(c, 0) + 0.35 * min(ment.get(c, 0) / min(denom, 4), 1) + 0.20 * evid.get(c, 0)
-                  for c in cand}
+
+        def coverage(c):
+            """Độ phủ thực thể: thực thể trong câu hỏi chiếm 60%, thực thể lân cận trên đồ thị 40%."""
+            seed = own.get(c, 0) / max(len(seed_ids), 1)
+            around = min(ment.get(c, 0) / min(max(len(near), 1), 4), 1)
+            return (0.6 * seed + 0.4 * around) if near else seed
+        scored = {c: 0.45 * lex.get(c, 0) + 0.35 * coverage(c) + 0.20 * evid.get(c, 0) for c in cand}
         best = sorted(scored, key=lambda c: -scored[c])
         rows = {r["id"]: r for r in self.store.chunks_by_id(best[: k * 3])}
         out, per_source = [], defaultdict(int)
@@ -255,7 +285,6 @@ class GraphRAG:
     def _generate_llm(self, q, facts, chunks):
         """LLM chỉ thấy tài liệu được đánh số [1]..[n] (dễ trích dẫn đúng hơn mã S2-C003);
         sau đó số được ánh xạ ngược về mã chunk. Số không tồn tại bị loại bỏ (chống bịa nguồn)."""
-        import re
         num = {c["id"]: i for i, c in enumerate(chunks, 1)}
         fact_lines = []
         for f in facts:

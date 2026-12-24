@@ -19,7 +19,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .ontology import (ENTITIES, ENTITY_BY_ID, PREVENTION_TRIGGERS, RELATION_BY_TYPE,
+from .ontology import (ENTITIES, ENTITY_BY_ID, HEADING_RELATIONS, PREVENTION_TRIGGERS, RELATION_BY_TYPE,
                        RISK_TRIGGERS)
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -178,8 +178,9 @@ class EntityMatcher:
                     taken.append((s, t)); hits.append((s, eid, m.group(0)))
             if self.lang != "en":
                 # alias không dấu khớp trên câu đã bỏ dấu
+                # Câu có dấu thì không so alias một âm tiết đã bỏ dấu: "thân" không phải "thận".
                 plain = _strip_accents(alias)
-                if plain != alias:
+                if plain != alias and (" " in plain or text == _strip_accents(text)):
                     for m in re.finditer(r"(?<![\w])" + re.escape(plain) + r"(?![\w])", _strip_accents(text), re.I):
                         s, t = m.span()
                         if any(s < b and t > a for a, b in taken):
@@ -269,6 +270,42 @@ def extract_relations(chunks: list[dict], sources: dict, matcher: EntityMatcher)
     return out, {k: sorted(v) for k, v in mentions.items()}
 
 
+def extract_complication_relations(chunks: list[dict], sources: dict, matcher: EntityMatcher) -> list[dict]:
+    """Quan hệ có chủ thể là biến chứng, lấy từ trang chuyên đề (vd. "Diabetic Kidney Disease").
+
+    Tên trang cho biết chủ thể, tiêu đề mục cho biết loại quan hệ; chỉ nhận thực thể đúng loại của
+    quan hệ đó. Mục không rõ loại thì bỏ qua để tránh gán sai.
+    """
+    rels: dict[tuple, dict] = {}
+    topic = {}
+    for sid, s in sources.items():
+        ids = [e for e, _ in matcher.find(s["title"]) if ENTITY_BY_ID[e]["type"] == "Complication"]
+        topic[sid] = list(dict.fromkeys(ids))
+    for ch in chunks:
+        heading = ch["section"].lower()
+        rule = next((r for r in HEADING_RELATIONS if any(t in heading for t in r[2])), None)
+        if not rule or not topic[ch["source_id"]]:
+            continue
+        rel, types, _ = rule
+        # Trang có hai chủ đề (tim, đột quỵ): câu hoặc tiêu đề nhắc riêng chủ đề nào thì chỉ gán cho chủ đề đó.
+        def about(text, subjects):
+            named = {e for e, _ in matcher.find(text)}
+            return [s for s in subjects if s in named] or subjects
+        in_section = about(ch["section"], topic[ch["source_id"]])
+        for sent in ch["sentences"]:
+            found = dict.fromkeys(e for e, _ in matcher.find(sent) if ENTITY_BY_ID[e]["type"] in types)
+            for src in about(sent, in_section):
+                for dst in found:
+                    if src == dst:
+                        continue
+                    r = rels.setdefault((src, rel, dst), {"src": src, "rel": rel, "dst": dst, "evidence": [], "sources": set()})
+                    if ch["id"] not in [e["chunk_id"] for e in r["evidence"]]:
+                        r["evidence"].append({"chunk_id": ch["id"], "sentence": sent[:400]})
+                    r["sources"].add(sources[ch["source_id"]]["url"])
+    return [{**r, "sources": sorted(r["sources"]), "support": len(r["evidence"]), "evidence": r["evidence"][:5]}
+            for r in rels.values()]
+
+
 # --------------------------------------------------------------------------- build
 def build_kb(sources_cfg: list[dict], raw_dir: Path, refresh: bool = False, log=print, rejected=()) -> dict:
     matcher = EntityMatcher("en")
@@ -284,6 +321,8 @@ def build_kb(sources_cfg: list[dict], raw_dir: Path, refresh: bool = False, log=
         chunks.extend(cks)
         log(f"  [{src['id']}] {src['type']:4s} {len(sections):3d} mục → {len(cks):3d} chunk  {src['url']}")
     relations, mentions = extract_relations(chunks, sources, matcher)
+    relations += extract_complication_relations(chunks, sources, matcher)
+    relations.sort(key=lambda r: (r["src"], r["rel"], -r["support"], r["dst"]))
     # Quan hệ trích tự động nhưng người rà soát thấy sai nghĩa (data/kb/rejected_relations.json)
     bad = {(r["src"], r["rel"], r["dst"]) for r in rejected}
     relations = [r for r in relations if (r["src"], r["rel"], r["dst"]) not in bad]

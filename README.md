@@ -53,7 +53,7 @@ Mật khẩu Neo4j trong `docker-compose.yml` chỉ dành cho chạy cục bộ;
 | CDC BRFSS 2015 | 253.680 bản ghi, 21 đặc trưng, 3 nhãn | UCI 891, doi: 10.24432/C53919 |
 | Dữ liệu mô phỏng | 3.200 mẫu, 7 biến | Sinh bằng chương trình |
 | Kho tri thức | 51 đoạn | ADA, WHO, CDC, NIDDK, Bộ Y tế |
-| Đồ thị KB_diabet | 58 thực thể, 121 quan hệ, 320 đoạn, 16 nguồn | WHO và NIDDK, danh sách ở `data/kb/sources.json` |
+| Đồ thị KB_diabet | 58 thực thể, 169 quan hệ, 320 đoạn, 16 nguồn | WHO và NIDDK, danh sách ở `data/kb/sources.json` |
 
 ## Kết quả
 
@@ -66,7 +66,7 @@ Mô hình CDC (MLP 21–64–32–3) trên 38.052 bản ghi kiểm tra:
 | **MLP, có hệ số lớp (đang dùng)** | 81,58% | 0,468 | 4,2% | 50,0% |
 
 - **Truy xuất TF-IDF:** Hit@3 đạt 11/12 trên bộ câu hỏi ban đầu và 30/30 trên bộ bổ sung.
-- **GraphRAG:** độ phủ 100% trên 12 câu hỏi, so với 8,3% khi truy xuất văn bản trực tiếp.
+- **GraphRAG:** độ phủ 100% trên 12 câu hỏi dùng khi phát triển. Trên 24 câu kiểm tra riêng, tìm đúng đoạn cho 14 câu; BM25 với câu hỏi dịch sang tiếng Anh đúng 20 câu (`results/graphrag_retrieval.json`).
 - **Chọn Agent:** hai lượt thử bằng câu hỏi mới chỉ đúng 10/20 và 14/20 trước khi sửa luật.
 
 Các bộ câu hỏi đều nhỏ và do tác giả tự soạn, nên kết quả có thể lạc quan hơn thực tế.
@@ -86,6 +86,7 @@ python -m scripts.compare_cdc --seed 2026      # so sánh với các thuật to�
 python -m scripts.build_kb                     # tải nguồn và dựng lại đồ thị
 python -m scripts.evaluate_retrieval
 python -m scripts.evaluate_routing
+python -m scripts.evaluate_graphrag
 python -m pytest -q
 ```
 

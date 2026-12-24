@@ -1,13 +1,13 @@
 {
  "meta": {
   "name": "KB_diabet",
-  "built_at": "2026-12-23T01:05:00+07:00",
+  "built_at": "2026-12-24T16:50:36+07:00",
   "extraction": "dictionary NER (ontology EN/VI) + sentence-level relation extraction with evidence",
   "counts": {
    "sources": 16,
    "chunks": 320,
    "entities": 58,
-   "relations": 121
+   "relations": 169
   }
  },
  "sources": [
@@ -234,6 +234,7 @@
     "blood_vessels",
     "blurred_vision",
     "diabetes",
+    "eye_disease",
     "fatigue",
     "foot_problems",
     "frequent_urination",
@@ -438,6 +439,7 @@
     "blood_vessels",
     "blurred_vision",
     "diabetes",
+    "eye_disease",
     "fatigue",
     "foot_problems",
     "frequent_urination",
@@ -672,6 +674,7 @@
    "text": "Symptoms of type 2 diabetes can develop slowly, over several years. Many people with type 2 diabetes have no symptoms, or symptoms can be so mild that people might not even notice them. In addition to the common symptoms of diabetes listed above, people may find out they have type 2 diabetes when they develop symptoms of other health problems from diabetes . These include. pain, numbness, or tingling in the feet or hands; sexual problems; chest pain; vision loss;",
    "mentions": [
     "diabetes",
+    "eye_disease",
     "foot_problems",
     "numbness",
     "type2"
@@ -1735,6 +1738,7 @@
     "blood_glucose",
     "diabetes",
     "healthy_eating",
+    "hypoglycemia",
     "insulin_therapy",
     "medicines",
     "physical_activity",
@@ -1841,6 +1845,7 @@
    "text": "Glucagon—a hormone that raises blood glucose levels—is the best way to treat severely low blood glucose . Ask your health care team if you need a prescription for glucagon. If you have a glucagon prescription, you should teach your family, friends, and coworkers when and how to give you glucagon in case you are not able to do it yourself.",
    "mentions": [
     "blood_glucose",
+    "hypoglycemia",
     "self_management"
    ]
   },
@@ -1922,6 +1927,7 @@
    "text": "Ask your primary care professional about adding other members to your team, including. a diabetes educator, nurse, or registered dietitian who can tell you more about your disease and how to improve your self-care; a dentist to check for gum diseases and other dental problems; an eye doctor to check for diabetic eye disease; a pharmacist to help you with your medicines; other specialists if you develop health problems such as heart disease , kidney disease , erectile dysfunction , or foot problems; a social worker who may be able to help you find financial help for diabetes care and community resources.",
    "mentions": [
     "diabetes",
+    "eye_disease",
     "foot_problems",
     "heart_disease",
     "kidney_disease",
@@ -2237,6 +2243,7 @@
    "mentions": [
     "blood_glucose",
     "diabetes",
+    "hypoglycemia",
     "insulin_hormone",
     "insulin_therapy",
     "medicines",
@@ -2250,7 +2257,7 @@
    "section": "Avoid low blood glucose",
    "text": "You can learn how to treat low blood glucose , let other people know what to do if you need help, and use a medical alert bracelet.",
    "mentions": [
-    "blood_glucose"
+    "hypoglycemia"
    ]
   },
   {
@@ -2262,6 +2269,7 @@
    "mentions": [
     "blood_glucose",
     "dka",
+    "hypoglycemia",
     "insulin_hormone",
     "physical_activity",
     "type1",
@@ -2352,6 +2360,7 @@
     "amputation",
     "blood_vessels",
     "diabetes",
+    "eye_disease",
     "heart_disease",
     "kidney_disease",
     "nerve_damage",
@@ -2720,9 +2729,9 @@
    "section": "Who is more likely to develop low blood glucose?",
    "text": "You are more likely to develop low blood glucose if you 4. have type 1 diabetes; take insulin or some other diabetes medicines; are age 65 or older 5; had low blood glucose before; have other health problems, such as kidney disease , heart disease , or cognitive impairment;",
    "mentions": [
-    "blood_glucose",
     "diabetes",
     "heart_disease",
+    "hypoglycemia",
     "insulin_therapy",
     "kidney_disease",
     "medicines",
@@ -2737,6 +2746,8 @@
    "text": "Symptoms of low blood glucose tend to come on quickly and can vary from person to person. As Table 1 below shows, symptoms can range from mild to severe. Symptoms of low blood glucose 6. If your blood glucose level is low, you may feel. shaky or jittery; hungry; tired; dizzy, lightheaded, confused, or irritable; your heart is beating too fast or not steadily; you have a headache; you can’t see or speak clearly. If your blood glucose level is very low, your brain may stop working as it should. You may. lose consciousness; have a seizure. Severe hypoglycemia is dangerous and needs to be treated right away.",
    "mentions": [
     "blood_glucose",
+    "fatigue",
+    "hunger",
     "hypoglycemia"
    ]
   },
@@ -2748,7 +2759,8 @@
    "text": "Your blood glucose level can drop while you sleep and stay low for several hours, causing serious problems. 7 Symptoms of low blood glucose while you sleep can include. crying out or having nightmares; sweating enough to make your pajamas or sheets damp; feeling tired, irritable, or confused after waking up. Although you may not wake up or notice any symptoms, low blood glucose can interfere with your sleep, which may affect your quality of life, mood, and ability to work. Having low blood glucose during sleep can also make you less likely to notice and respond to symptoms of low blood glucose during the day.",
    "mentions": [
     "blood_glucose",
-    "fatigue"
+    "fatigue",
+    "hypoglycemia"
    ]
   },
   {
@@ -2773,6 +2785,7 @@
    "mentions": [
     "blood_glucose",
     "diabetes",
+    "hypoglycemia",
     "insulin_hormone",
     "medicines",
     "pancreas"
@@ -2787,6 +2800,7 @@
    "mentions": [
     "blood_glucose",
     "diabetes",
+    "hypoglycemia",
     "medicines",
     "physical_activity"
    ]
@@ -2798,7 +2812,8 @@
    "section": "What causes low blood glucose in people with diabetes?",
    "text": "Alcohol makes it harder for your body to keep your blood glucose level steady, especially if you haven’t eaten in a while. Alcohol can also keep you from feeling the first symptoms of low blood glucose, which can lead to severe symptoms. When you’re sick , you may not be able to eat as much or keep food down, which can lower blood glucose.",
    "mentions": [
-    "blood_glucose"
+    "blood_glucose",
+    "hypoglycemia"
    ]
   },
   {
@@ -2824,6 +2839,7 @@
    "text": "Carry a source of fast-acting carbohydrate, such as glucose tablets or a juice box, with you. Also, if you drink alcoholic beverages, it’s safer to eat some food at the same time. Be safe during exercise or physical activity. Physical activity can lower your blood glucose during the activity and for hours afterward. You may need to check your blood glucose before, during, and after physical activity and adjust your medicine or carbohydrate intake to prevent low blood glucose. For example, you might eat a snack before physical activity to prevent low blood glucose. Work with your doctor or health care team to prevent low blood glucose.",
    "mentions": [
     "blood_glucose",
+    "hypoglycemia",
     "medicines",
     "physical_activity",
     "self_management"
@@ -2836,8 +2852,8 @@
    "section": "How can I prevent low blood glucose if I have diabetes?",
    "text": "Ask your team if any of your diabetes medicines can cause low blood glucose and how you can prevent and treat symptoms. Work with your doctor or health care team to adjust your diabetes management plan as needed.",
    "mentions": [
-    "blood_glucose",
     "diabetes",
+    "hypoglycemia",
     "medicines",
     "self_management"
    ]
@@ -2850,6 +2866,7 @@
    "text": "If you begin to feel one or more symptoms of low blood glucose, check your blood glucose level. If your blood glucose level is below your target or less than 70 mg/dL, follow these steps. four glucose tablets or one tube of glucose gel; 1/2 cup (4 ounces) of fruit juice—not low-calorie or reduced-sugar juice. If you have kidney disease, don’t drink orange juice because it has a lot of potassium. Apple, grape, or cranberry juice are good options; 1/2 can (4 to 6 ounces) of soda—not low-calorie or reduced-sugar soda; 1 tablespoon of sugar, honey, or corn syrup. Wait 15 minutes and check your blood glucose level again.",
    "mentions": [
     "blood_glucose",
+    "hypoglycemia",
     "kidney_disease"
    ]
   },
@@ -2872,6 +2889,7 @@
    "mentions": [
     "blood_glucose",
     "diabetes",
+    "hypoglycemia",
     "medicines"
    ]
   },
@@ -2883,6 +2901,7 @@
    "text": "Glucagon —a hormone that raises blood glucose levels—is the best way to treat severely low blood glucose. Available as an injection or a nasal spray, glucagon will quickly raise your blood glucose level. Your doctor can prescribe you a glucagon kit for use in case of an emergency. If your blood glucose level drops very low, you won’t be able to treat it by yourself. Be prepared to address severely low blood glucose by. talking with your doctor or health care team about when and how to use a glucagon emergency kit. If you have an emergency kit, regularly check the date on the package to make sure it hasn’t expired; teaching your family, friends, and coworkers when and how to give you glucagon.",
    "mentions": [
     "blood_glucose",
+    "hypoglycemia",
     "self_management"
    ]
   },
@@ -2893,8 +2912,8 @@
    "section": "What if I have severe low blood glucose and can’t treat myself?",
    "text": "Tell them to call 911 right away after giving you glucagon or if you don’t have a glucagon emergency kit with you; wearing a medical alert identification bracelet or pendant. A medical alert ID tells other people that you have diabetes and need care right away. Getting prompt care can help prevent the serious problems that low blood glucose levels can cause;",
    "mentions": [
-    "blood_glucose",
-    "diabetes"
+    "diabetes",
+    "hypoglycemia"
    ]
   },
   {
@@ -3136,6 +3155,7 @@
     "blood_vessels",
     "blurred_vision",
     "diabetes",
+    "eye_disease",
     "medicines"
    ]
   },
@@ -3313,6 +3333,7 @@
    "text": "Your doctor may treat your eyes with anti-VEGF medicine, such as aflibercept, bevacizumab, or ranibizumab. These medicines block the growth of abnormal blood vessels in the eye. Anti-VEGF medicines can also stop fluid leaks, which can help treat diabetic macular edema . The doctor will inject an anti-VEGF medicine into your eyes during office visits. You'll have several treatments during the first few months, then fewer treatments after you finish the first round of therapy. Your doctor will use medicine to numb your eyes so you don’t feel pain. The needle is about the thickness of a human hair. Anti-VEGF treatments can stop further vision loss and may improve vision in some people.",
    "mentions": [
     "blood_vessels",
+    "eye_disease",
     "medicines"
    ]
   },
@@ -3384,6 +3405,7 @@
    "section": "What if I already have some vision loss from diabetes?",
    "text": "Ask your eye care professional to help you find a low vision and rehabilitation clinic. Special eye care professionals can help you manage vision loss that cannot be corrected with glasses, contact lenses, medicine, or surgery. Special devices and training may help you make the most of your remaining vision so that you can continue to be active, enjoy hobbies, visit friends and family members, and live without help from others.",
    "mentions": [
+    "eye_disease",
     "medicines"
    ]
   },
@@ -3532,6 +3554,7 @@
    "mentions": [
     "diabetes",
     "high_blood_pressure",
+    "kidney_disease",
     "medicines"
    ]
   },
@@ -3800,6 +3823,7 @@
     "bp_check",
     "cholesterol",
     "diabetes",
+    "eye_disease",
     "heart_disease",
     "physical_activity",
     "quit_smoking",
@@ -4083,8 +4107,8 @@
    "section": "What problems does diabetic neuropathy cause?",
    "text": "Autonomic neuropathy can cause problems with how your organs work , including problems with your heart rate and blood pressure, digestion, urination , and ability to sense when you have low blood glucose.",
    "mentions": [
-    "blood_glucose",
     "bp_check",
+    "hypoglycemia",
     "nerve_damage"
    ]
   },
@@ -4457,6 +4481,7 @@
    "name_vi": "Đói nhiều",
    "aliases_en": [
     "very hungry",
+    "hungry",
     "hunger",
     "eating more"
    ],
@@ -4489,6 +4514,7 @@
    "name_vi": "Mệt mỏi",
    "aliases_en": [
     "fatigue",
+    "tired",
     "very tired",
     "tiredness",
     "feeling tired",
@@ -4973,6 +4999,7 @@
     "kidney failure",
     "kidney disease",
     "kidney problems",
+    "kidney damage",
     "kidneys to stop working"
    ],
    "aliases_vi": [
@@ -4987,7 +5014,9 @@
    "name_vi": "Bệnh mắt, mù lòa",
    "aliases_en": [
     "blindness",
+    "eye disease",
     "eye problems",
+    "vision loss",
     "going blind",
     "retinopathy",
     "trouble seeing"
@@ -5065,6 +5094,7 @@
    "name": "Low blood sugar (hypoglycemia)",
    "name_vi": "Hạ đường huyết",
    "aliases_en": [
+    "low blood glucose",
     "low blood sugar",
     "hypoglycemia",
     "hypoglycaemia"
@@ -5294,6 +5324,80 @@
   {
    "src": "diabetes",
    "rel": "CAN_LEAD_TO",
+   "dst": "eye_disease",
+   "evidence": [
+    {
+     "chunk_id": "S1-C001",
+     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
+    },
+    {
+     "chunk_id": "S1-C005",
+     "sentence": "Diabetes can cause permanent vision loss by damaging blood vessels in the eyes."
+    },
+    {
+     "chunk_id": "S1-C011",
+     "sentence": "Additional medical care may be needed to treat the effects of diabetes: foot care to treat ulcers screening and treatment for kidney disease eye exams to screen for retinopathy (which causes blindness)."
+    },
+    {
+     "chunk_id": "S1-C015",
+     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
+    },
+    {
+     "chunk_id": "S1-C019",
+     "sentence": "Diabetes can cause permanent vision loss by damaging blood vessels in the eyes."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke",
+    "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+   ],
+   "support": 32
+  },
+  {
+   "src": "diabetes",
+   "rel": "CAN_LEAD_TO",
+   "dst": "kidney_disease",
+   "evidence": [
+    {
+     "chunk_id": "S1-C001",
+     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
+    },
+    {
+     "chunk_id": "S1-C004",
+     "sentence": "Another 390 000 kidney disease deaths were caused by diabetes, and high blood glucose causes around 10% of cardiovascular deaths (1) ."
+    },
+    {
+     "chunk_id": "S1-C005",
+     "sentence": "People with diabetes have a higher risk of health problems including heart attack, stroke and kidney failure."
+    },
+    {
+     "chunk_id": "S1-C011",
+     "sentence": "Additional medical care may be needed to treat the effects of diabetes: foot care to treat ulcers screening and treatment for kidney disease eye exams to screen for retinopathy (which causes blindness)."
+    },
+    {
+     "chunk_id": "S1-C015",
+     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy",
+    "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+   ],
+   "support": 27
+  },
+  {
+   "src": "diabetes",
+   "rel": "CAN_LEAD_TO",
    "dst": "nerve_damage",
    "evidence": [
     {
@@ -5405,75 +5509,36 @@
   {
    "src": "diabetes",
    "rel": "CAN_LEAD_TO",
-   "dst": "kidney_disease",
+   "dst": "hypoglycemia",
    "evidence": [
     {
-     "chunk_id": "S1-C001",
-     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
+     "chunk_id": "S5-C014",
+     "sentence": "If you take insulin or other diabetes medicines, checking your blood glucose level at home may help you avoid high or low blood glucose levels."
     },
     {
-     "chunk_id": "S1-C004",
-     "sentence": "Another 390 000 kidney disease deaths were caused by diabetes, and high blood glucose causes around 10% of cardiovascular deaths (1) ."
+     "chunk_id": "S5-C021",
+     "sentence": "When your blood glucose level is too low, it is called hypoglycemia ."
     },
     {
-     "chunk_id": "S1-C005",
-     "sentence": "People with diabetes have a higher risk of health problems including heart attack, stroke and kidney failure."
+     "chunk_id": "S5-C022",
+     "sentence": "Glucagon—a hormone that raises blood glucose levels—is the best way to treat severely low blood glucose ."
     },
     {
-     "chunk_id": "S1-C011",
-     "sentence": "Additional medical care may be needed to treat the effects of diabetes: foot care to treat ulcers screening and treatment for kidney disease eye exams to screen for retinopathy (which causes blindness)."
+     "chunk_id": "S6-C003",
+     "sentence": "If you take insulin or certain diabetes medicines , drinking alcohol can make your blood glucose level drop too low, which is called hypoglycemia ."
     },
     {
-     "chunk_id": "S1-C015",
-     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
+     "chunk_id": "S6-C020",
+     "sentence": "Low blood glucose levels may last for hours or days after physical activity."
     }
    ],
    "sources": [
-    "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf",
     "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
     "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke",
     "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy",
-    "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
    ],
-   "support": 26
-  },
-  {
-   "src": "diabetes",
-   "rel": "CAN_LEAD_TO",
-   "dst": "eye_disease",
-   "evidence": [
-    {
-     "chunk_id": "S1-C001",
-     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
-    },
-    {
-     "chunk_id": "S1-C011",
-     "sentence": "Additional medical care may be needed to treat the effects of diabetes: foot care to treat ulcers screening and treatment for kidney disease eye exams to screen for retinopathy (which causes blindness)."
-    },
-    {
-     "chunk_id": "S1-C015",
-     "sentence": "Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation."
-    },
-    {
-     "chunk_id": "S1-C028",
-     "sentence": "Additional medical care may be needed to treat the effects of diabetes: foot care to treat ulcers; screening and treatment for kidney disease; eye exams to screen for retinopathy (which causes blindness);"
-    },
-    {
-     "chunk_id": "P1-C008",
-     "sentence": "When your blood sugar (glucose) is close to normal, you are likely to:; have more energy; be less tired and thirsty; need to pass urine less often; heal better; have fewer skin or bladder infections You will also have less chance of having health problems caused by diabetes such as:; heart attack or stroke; eye problems that can lead to trouble seeing or going blind; pain, tingling, or numbness in"
-    }
-   ],
-   "sources": [
-    "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke",
-    "https://www.who.int/news-room/fact-sheets/detail/diabetes"
-   ],
-   "support": 23
+   "support": 24
   },
   {
    "src": "diabetes",
@@ -5543,40 +5608,6 @@
   },
   {
    "src": "diabetes",
-   "rel": "CAN_LEAD_TO",
-   "dst": "hypoglycemia",
-   "evidence": [
-    {
-     "chunk_id": "S5-C021",
-     "sentence": "When your blood glucose level is too low, it is called hypoglycemia ."
-    },
-    {
-     "chunk_id": "S6-C003",
-     "sentence": "If you take insulin or certain diabetes medicines , drinking alcohol can make your blood glucose level drop too low, which is called hypoglycemia ."
-    },
-    {
-     "chunk_id": "S8-C001",
-     "sentence": "Low blood glucose , also called low blood sugar or hypoglycemia, occurs when the level of glucose in your blood drops below what is healthy for you."
-    },
-    {
-     "chunk_id": "S8-C004",
-     "sentence": "Severe hypoglycemia is dangerous and needs to be treated right away."
-    },
-    {
-     "chunk_id": "S8-C006",
-     "sentence": "Repeated episodes of low blood glucose can lead to. high blood glucose levels, if worry or fear of low blood glucose keeps you from taking the medicines you need to manage your diabetes 8; hypoglycemia unawareness, a condition in which you don’t notice any symptoms of low blood glucose until your blood glucose level has dropped very low;"
-    }
-   ],
-   "sources": [
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
-   ],
-   "support": 7
-  },
-  {
-   "src": "diabetes",
    "rel": "DIAGNOSED_OR_MONITORED_BY",
    "dst": "blood_glucose",
    "evidence": [
@@ -5614,7 +5645,7 @@
     "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
     "https://www.who.int/news-room/fact-sheets/detail/diabetes"
    ],
-   "support": 91
+   "support": 87
   },
   {
    "src": "diabetes",
@@ -5968,7 +5999,7 @@
     "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes",
     "https://www.who.int/news-room/fact-sheets/detail/diabetes"
    ],
-   "support": 8
+   "support": 9
   },
   {
    "src": "diabetes",
@@ -6129,6 +6160,26 @@
   {
    "src": "diabetes",
    "rel": "HAS_SYMPTOM",
+   "dst": "hunger",
+   "evidence": [
+    {
+     "chunk_id": "S2-C001",
+     "sentence": "Common symptoms of diabetes include. increased urination; feeling very thirsty; feeling very hungry, even after you have eaten; blurred vision; fatigue; sores that do not heal; frequent infections, such as urinary tract infections , skin infections , or yeast infections."
+    },
+    {
+     "chunk_id": "S8-C004",
+     "sentence": "If your blood glucose level is low, you may feel. shaky or jittery; hungry; tired; dizzy, lightheaded, confused, or irritable; your heart is beating too fast or not steadily; you have a headache; you can’t see or speak clearly."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+   ],
+   "support": 2
+  },
+  {
+   "src": "diabetes",
+   "rel": "HAS_SYMPTOM",
    "dst": "infections",
    "evidence": [
     {
@@ -6165,21 +6216,6 @@
     "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
    ],
    "support": 2
-  },
-  {
-   "src": "diabetes",
-   "rel": "HAS_SYMPTOM",
-   "dst": "hunger",
-   "evidence": [
-    {
-     "chunk_id": "S2-C001",
-     "sentence": "Common symptoms of diabetes include. increased urination; feeling very thirsty; feeling very hungry, even after you have eaten; blurred vision; fatigue; sores that do not heal; frequent infections, such as urinary tract infections , skin infections , or yeast infections."
-    }
-   ],
-   "sources": [
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
-   ],
-   "support": 1
   },
   {
    "src": "diabetes",
@@ -6647,6 +6683,145 @@
    "support": 3
   },
   {
+   "src": "eye_disease",
+   "rel": "DIAGNOSED_OR_MONITORED_BY",
+   "dst": "eye_exam",
+   "evidence": [
+    {
+     "chunk_id": "S10-C015",
+     "sentence": "Having a full, dilated eye exam is the best way to check for eye problems from diabetes."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "eye_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "cholesterol",
+   "evidence": [
+    {
+     "chunk_id": "S10-C011",
+     "sentence": "High blood cholesterol and smoking may also raise your risk for diabetic eye disease."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "eye_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "high_blood_pressure",
+   "evidence": [
+    {
+     "chunk_id": "S10-C011",
+     "sentence": "Your risk is greater with. high blood glucose that is not treated; high blood pressure that is not treated."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "eye_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "self_management",
+   "evidence": [
+    {
+     "chunk_id": "S10-C012",
+     "sentence": "Your health care team will suggest regular eye exams during pregnancy to catch and treat problems early and protect your vision."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "eye_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "tobacco",
+   "evidence": [
+    {
+     "chunk_id": "S10-C011",
+     "sentence": "High blood cholesterol and smoking may also raise your risk for diabetic eye disease."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "eye_disease",
+   "rel": "MANAGED_BY",
+   "dst": "medicines",
+   "evidence": [
+    {
+     "chunk_id": "S10-C017",
+     "sentence": "Doctors may treat advanced eye problems with medicine, laser treatments, surgery, or a combination of these options."
+    },
+    {
+     "chunk_id": "S10-C019",
+     "sentence": "Your doctor usually provides this treatment during several office visits, using medicine to numb your eyes."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+   ],
+   "support": 2
+  },
+  {
+   "src": "eye_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "quit_smoking",
+   "evidence": [
+    {
+     "chunk_id": "S10-C023",
+     "sentence": "To prevent diabetic eye disease, or to keep it from getting worse, manage your diabetes ABCs: your A1c, blood pressure, and cholesterol; and quit smoking if you smoke."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "foot_problems",
+   "rel": "CAN_LEAD_TO",
+   "dst": "amputation",
+   "evidence": [
+    {
+     "chunk_id": "S9-C002",
+     "sentence": "Gangrene and foot ulcers that do not get better with treatment can lead to an amputation of your toe, foot, or part of your leg."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+   ],
+   "support": 1
+  },
+  {
+   "src": "foot_problems",
+   "rel": "PREVENTED_BY",
+   "dst": "self_management",
+   "evidence": [
+    {
+     "chunk_id": "S9-C003",
+     "sentence": "Work with your health care team to make a diabetes self-care plan, which is an action plan for how you will manage your diabetes."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+   ],
+   "support": 1
+  },
+  {
    "src": "gestational",
    "rel": "DIAGNOSED_OR_MONITORED_BY",
    "dst": "blood_glucose",
@@ -6888,6 +7063,556 @@
     "https://www.who.int/news-room/fact-sheets/detail/diabetes"
    ],
    "support": 3
+  },
+  {
+   "src": "gum_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "healthy_eating",
+   "evidence": [
+    {
+     "chunk_id": "S15-C011",
+     "sentence": "Consume healthy meals and beverages and follow the meal plan you and your doctor or registered dietitian have worked out."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/gum-disease-dental-problems"
+   ],
+   "support": 1
+  },
+  {
+   "src": "gum_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "screening",
+   "evidence": [
+    {
+     "chunk_id": "S15-C012",
+     "sentence": "Don’t let these concerns stop you from having regular checkups."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/gum-disease-dental-problems"
+   ],
+   "support": 1
+  },
+  {
+   "src": "heart_disease",
+   "rel": "DIAGNOSED_OR_MONITORED_BY",
+   "dst": "a1c",
+   "evidence": [
+    {
+     "chunk_id": "S12-C022",
+     "sentence": "Tests used to monitor your diabetes—A1C, blood pressure, and cholesterol—help your doctor decide whether it is important to do additional tests to check your heart health or to refer you to a specialist such as a cardiologist ."
+    },
+    {
+     "chunk_id": "S12-C023",
+     "sentence": "What can we do to lower my chances of getting heart disease?; How can we work together to help me maintain my goals for A1C, blood pressure, and cholesterol?; What medicines, such as aspirin or a statin, will help protect my heart?; Are there diabetes medicines that will help protect my heart?;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 2
+  },
+  {
+   "src": "heart_disease",
+   "rel": "DIAGNOSED_OR_MONITORED_BY",
+   "dst": "bp_check",
+   "evidence": [
+    {
+     "chunk_id": "S12-C022",
+     "sentence": "Tests used to monitor your diabetes—A1C, blood pressure, and cholesterol—help your doctor decide whether it is important to do additional tests to check your heart health or to refer you to a specialist such as a cardiologist ."
+    },
+    {
+     "chunk_id": "S12-C023",
+     "sentence": "What can we do to lower my chances of getting heart disease?; How can we work together to help me maintain my goals for A1C, blood pressure, and cholesterol?; What medicines, such as aspirin or a statin, will help protect my heart?; Are there diabetes medicines that will help protect my heart?;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 2
+  },
+  {
+   "src": "heart_disease",
+   "rel": "HAS_SYMPTOM",
+   "dst": "fatigue",
+   "evidence": [
+    {
+     "chunk_id": "S12-C024",
+     "sentence": "Call 9-1-1 right away if you have any of these warning signs of a heart attack. pain or pressure in your chest that lasts longer than a few minutes or goes away and comes back; pain or discomfort in one or both of your arms or shoulders, or your back, neck, or jaw; shortness of breath; sweating or light-headedness; indigestion or nausea (feeling sick to your stomach); feeling very tired."
+    },
+    {
+     "chunk_id": "S12-C025",
+     "sentence": "Women may experience chest pain, nausea, and vomiting; feel very tired (sometimes for days); and have pain that spreads to the back, neck, throat, arms, shoulders, or jaw."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 2
+  },
+  {
+   "src": "heart_disease",
+   "rel": "HAS_SYMPTOM",
+   "dst": "nausea",
+   "evidence": [
+    {
+     "chunk_id": "S12-C024",
+     "sentence": "Call 9-1-1 right away if you have any of these warning signs of a heart attack. pain or pressure in your chest that lasts longer than a few minutes or goes away and comes back; pain or discomfort in one or both of your arms or shoulders, or your back, neck, or jaw; shortness of breath; sweating or light-headedness; indigestion or nausea (feeling sick to your stomach); feeling very tired."
+    },
+    {
+     "chunk_id": "S12-C025",
+     "sentence": "Women may experience chest pain, nausea, and vomiting; feel very tired (sometimes for days); and have pain that spreads to the back, neck, throat, arms, shoulders, or jaw."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 2
+  },
+  {
+   "src": "heart_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "medicines",
+   "evidence": [
+    {
+     "chunk_id": "S12-C019",
+     "sentence": "Medicines may be an important part of your treatment plan."
+    },
+    {
+     "chunk_id": "S12-C020",
+     "sentence": "In addition, certain diabetes medicines have been shown to reduce the risk of heart attacks and death in patients at very high risk of having a heart attack."
+    },
+    {
+     "chunk_id": "S12-C021",
+     "sentence": "Before you start a new medicine, ask your doctor about possible side effects and how you can avoid them."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 3
+  },
+  {
+   "src": "heart_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "healthy_eating",
+   "evidence": [
+    {
+     "chunk_id": "S12-C017",
+     "sentence": "Follow your healthy eating plan ; Make physical activity part of your routine ; Stay at or get to a healthy weight; Get enough sleep."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 1
+  },
+  {
+   "src": "heart_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "physical_activity",
+   "evidence": [
+    {
+     "chunk_id": "S12-C017",
+     "sentence": "Follow your healthy eating plan ; Make physical activity part of your routine ; Stay at or get to a healthy weight; Get enough sleep."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 1
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "medicines",
+   "evidence": [
+    {
+     "chunk_id": "S8-C003",
+     "sentence": "You are more likely to develop low blood glucose if you 4. have type 1 diabetes; take insulin or some other diabetes medicines; are age 65 or older 5; had low blood glucose before; have other health problems, such as kidney disease , heart disease , or cognitive impairment;"
+    },
+    {
+     "chunk_id": "S8-C007",
+     "sentence": "Low blood glucose levels can be a side effect of insulin or some other medicines that help your pancreas release insulin into your blood."
+    },
+    {
+     "chunk_id": "S8-C008",
+     "sentence": "Continuing to take medicines that lower your glucose level while fasting for a medical procedure or for other purposes can also increase the risk for low blood glucose."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 3
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "insulin_therapy",
+   "evidence": [
+    {
+     "chunk_id": "S8-C003",
+     "sentence": "You are more likely to develop low blood glucose if you 4. have type 1 diabetes; take insulin or some other diabetes medicines; are age 65 or older 5; had low blood glucose before; have other health problems, such as kidney disease , heart disease , or cognitive impairment;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 1
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "physical_activity",
+   "evidence": [
+    {
+     "chunk_id": "S8-C008",
+     "sentence": "Increasing physical activity."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 1
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "HAS_SYMPTOM",
+   "dst": "fatigue",
+   "evidence": [
+    {
+     "chunk_id": "S8-C004",
+     "sentence": "If your blood glucose level is low, you may feel. shaky or jittery; hungry; tired; dizzy, lightheaded, confused, or irritable; your heart is beating too fast or not steadily; you have a headache; you can’t see or speak clearly."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 1
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "HAS_SYMPTOM",
+   "dst": "hunger",
+   "evidence": [
+    {
+     "chunk_id": "S8-C004",
+     "sentence": "If your blood glucose level is low, you may feel. shaky or jittery; hungry; tired; dizzy, lightheaded, confused, or irritable; your heart is beating too fast or not steadily; you have a headache; you can’t see or speak clearly."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 1
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "MANAGED_BY",
+   "dst": "self_management",
+   "evidence": [
+    {
+     "chunk_id": "S8-C016",
+     "sentence": "Be prepared to address severely low blood glucose by. talking with your doctor or health care team about when and how to use a glucagon emergency kit."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 1
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "PREVENTED_BY",
+   "dst": "self_management",
+   "evidence": [
+    {
+     "chunk_id": "S8-C010",
+     "sentence": "Ask your doctor or health care team how to check your blood glucose level."
+    },
+    {
+     "chunk_id": "S8-C011",
+     "sentence": "Work with your doctor or health care team to prevent low blood glucose."
+    },
+    {
+     "chunk_id": "S8-C012",
+     "sentence": "Work with your doctor or health care team to adjust your diabetes management plan as needed."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 3
+  },
+  {
+   "src": "hypoglycemia",
+   "rel": "PREVENTED_BY",
+   "dst": "healthy_eating",
+   "evidence": [
+    {
+     "chunk_id": "S8-C010",
+     "sentence": "Make sure your regular eating plan includes meals, snacks, and beverages with enough carbohydrates to help keep your blood glucose level in your target range."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+   ],
+   "support": 1
+  },
+  {
+   "src": "kidney_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "family_history",
+   "evidence": [
+    {
+     "chunk_id": "S11-C005",
+     "sentence": "You are also more likely to develop kidney disease if you have diabetes and. smoke; don’t follow your diabetes eating plan; eat foods high in salt; are not active; are overweight; have heart disease; have a family history of kidney failure;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "kidney_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "high_blood_pressure",
+   "evidence": [
+    {
+     "chunk_id": "S11-C004",
+     "sentence": "Many people with diabetes also develop high blood pressure , which can also damage your kidneys."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "kidney_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "overweight",
+   "evidence": [
+    {
+     "chunk_id": "S11-C005",
+     "sentence": "You are also more likely to develop kidney disease if you have diabetes and. smoke; don’t follow your diabetes eating plan; eat foods high in salt; are not active; are overweight; have heart disease; have a family history of kidney failure;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "kidney_disease",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "tobacco",
+   "evidence": [
+    {
+     "chunk_id": "S11-C005",
+     "sentence": "You are also more likely to develop kidney disease if you have diabetes and. smoke; don’t follow your diabetes eating plan; eat foods high in salt; are not active; are overweight; have heart disease; have a family history of kidney failure;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "kidney_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "healthy_eating",
+   "evidence": [
+    {
+     "chunk_id": "S11-C012",
+     "sentence": "Work with a dietitian to develop a diabetes meal plan and limit salt and sodium ."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "kidney_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "medicines",
+   "evidence": [
+    {
+     "chunk_id": "S11-C007",
+     "sentence": "Healthy lifestyle habits and taking your medicines as prescribed can help you achieve these goals and improve your health overall."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "kidney_disease",
+   "rel": "PREVENTED_BY",
+   "dst": "physical_activity",
+   "evidence": [
+    {
+     "chunk_id": "S11-C012",
+     "sentence": "Make physical activity part of your routine; Stay at or get to a healthy weight; Get enough sleep."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "CAN_LEAD_TO",
+   "dst": "foot_problems",
+   "evidence": [
+    {
+     "chunk_id": "S13-C010",
+     "sentence": "Peripheral neuropathy can lead to foot complications , such as sores, ulcers, and infections, because nerve damage can make you lose feeling in your feet."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "cholesterol",
+   "evidence": [
+    {
+     "chunk_id": "S13-C006",
+     "sentence": "You are also more likely to develop nerve damage if you have diabetes and. are overweight; have high blood pressure; have high cholesterol; have advanced kidney disease; drink too many alcoholic drinks; smoke."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "genes",
+   "evidence": [
+    {
+     "chunk_id": "S13-C006",
+     "sentence": "Research also suggests that certain genes may make people more likely to develop diabetic neuropathy."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "high_blood_pressure",
+   "evidence": [
+    {
+     "chunk_id": "S13-C006",
+     "sentence": "You are also more likely to develop nerve damage if you have diabetes and. are overweight; have high blood pressure; have high cholesterol; have advanced kidney disease; drink too many alcoholic drinks; smoke."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "overweight",
+   "evidence": [
+    {
+     "chunk_id": "S13-C006",
+     "sentence": "You are also more likely to develop nerve damage if you have diabetes and. are overweight; have high blood pressure; have high cholesterol; have advanced kidney disease; drink too many alcoholic drinks; smoke."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "HAS_RISK_FACTOR",
+   "dst": "tobacco",
+   "evidence": [
+    {
+     "chunk_id": "S13-C006",
+     "sentence": "You are also more likely to develop nerve damage if you have diabetes and. are overweight; have high blood pressure; have high cholesterol; have advanced kidney disease; drink too many alcoholic drinks; smoke."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "PREVENTED_BY",
+   "dst": "healthy_eating",
+   "evidence": [
+    {
+     "chunk_id": "S13-C012",
+     "sentence": "You should also take the following steps to help prevent diabetes-related nerve damage: be physically active; follow your diabetes meal plan; get help to quit smoking; limit alcoholic drinks to no more than one drink per day for women and no more than two drinks per day for men; take any diabetes medicines and other medicines your doctor prescribes;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "PREVENTED_BY",
+   "dst": "medicines",
+   "evidence": [
+    {
+     "chunk_id": "S13-C012",
+     "sentence": "You should also take the following steps to help prevent diabetes-related nerve damage: be physically active; follow your diabetes meal plan; get help to quit smoking; limit alcoholic drinks to no more than one drink per day for women and no more than two drinks per day for men; take any diabetes medicines and other medicines your doctor prescribes;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "PREVENTED_BY",
+   "dst": "physical_activity",
+   "evidence": [
+    {
+     "chunk_id": "S13-C012",
+     "sentence": "You should also take the following steps to help prevent diabetes-related nerve damage: be physically active; follow your diabetes meal plan; get help to quit smoking; limit alcoholic drinks to no more than one drink per day for women and no more than two drinks per day for men; take any diabetes medicines and other medicines your doctor prescribes;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
+  },
+  {
+   "src": "nerve_damage",
+   "rel": "PREVENTED_BY",
+   "dst": "quit_smoking",
+   "evidence": [
+    {
+     "chunk_id": "S13-C012",
+     "sentence": "You should also take the following steps to help prevent diabetes-related nerve damage: be physically active; follow your diabetes meal plan; get help to quit smoking; limit alcoholic drinks to no more than one drink per day for women and no more than two drinks per day for men; take any diabetes medicines and other medicines your doctor prescribes;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy"
+   ],
+   "support": 1
   },
   {
    "src": "prediabetes",
@@ -7309,6 +8034,74 @@
    "support": 1
   },
   {
+   "src": "stroke",
+   "rel": "HAS_SYMPTOM",
+   "dst": "numbness",
+   "evidence": [
+    {
+     "chunk_id": "S12-C025",
+     "sentence": "Call 9-1-1 right away if you have any of these warning signs of a stroke, including sudden. weakness or numbness of your face, arm, or leg on one side of your body; confusion, or trouble talking or understanding; dizziness, loss of balance, or trouble walking; trouble seeing out of one or both eyes; sudden, severe headache."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 1
+  },
+  {
+   "src": "stroke",
+   "rel": "PREVENTED_BY",
+   "dst": "medicines",
+   "evidence": [
+    {
+     "chunk_id": "S12-C019",
+     "sentence": "Medicines may be an important part of your treatment plan."
+    },
+    {
+     "chunk_id": "S12-C020",
+     "sentence": "Take medicines the way your doctor or health care team tells you to."
+    },
+    {
+     "chunk_id": "S12-C021",
+     "sentence": "Before you start a new medicine, ask your doctor about possible side effects and how you can avoid them."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 3
+  },
+  {
+   "src": "stroke",
+   "rel": "PREVENTED_BY",
+   "dst": "healthy_eating",
+   "evidence": [
+    {
+     "chunk_id": "S12-C017",
+     "sentence": "Follow your healthy eating plan ; Make physical activity part of your routine ; Stay at or get to a healthy weight; Get enough sleep."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 1
+  },
+  {
+   "src": "stroke",
+   "rel": "PREVENTED_BY",
+   "dst": "physical_activity",
+   "evidence": [
+    {
+     "chunk_id": "S12-C017",
+     "sentence": "Follow your healthy eating plan ; Make physical activity part of your routine ; Stay at or get to a healthy weight; Get enough sleep."
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+   ],
+   "support": 1
+  },
+  {
    "src": "type1",
    "rel": "CAN_LEAD_TO",
    "dst": "dka",
@@ -7344,13 +8137,17 @@
    "evidence": [
     {
      "chunk_id": "S8-C002",
-     "sentence": "In a large global study of people with diabetes who take insulin, 4 in 5 people with type 1 diabetes and nearly half of those with type 2 diabetes reported a low blood sugar event at least once over a 4-week period."
+     "sentence": "Low blood glucose is common among people with type 1 diabetes and among people with type 2 diabetes who take insulin or some other diabetes medicines ."
+    },
+    {
+     "chunk_id": "S8-C003",
+     "sentence": "You are more likely to develop low blood glucose if you 4. have type 1 diabetes; take insulin or some other diabetes medicines; are age 65 or older 5; had low blood glucose before; have other health problems, such as kidney disease , heart disease , or cognitive impairment;"
     }
    ],
    "sources": [
     "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
    ],
-   "support": 1
+   "support": 2
   },
   {
    "src": "type1",
@@ -7368,22 +8165,13 @@
     {
      "chunk_id": "S5-C033",
      "sentence": "The study showed that participants with type 1 diabetes who kept their blood glucose levels close to normal greatly lowered their chances of developing eye, kidney, and nerve disease."
-    },
-    {
-     "chunk_id": "S8-C002",
-     "sentence": "Low blood glucose is common among people with type 1 diabetes and among people with type 2 diabetes who take insulin or some other diabetes medicines ."
-    },
-    {
-     "chunk_id": "S8-C003",
-     "sentence": "You are more likely to develop low blood glucose if you 4. have type 1 diabetes; take insulin or some other diabetes medicines; are age 65 or older 5; had low blood glucose before; have other health problems, such as kidney disease , heart disease , or cognitive impairment;"
     }
    ],
    "sources": [
     "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
     "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
    ],
-   "support": 5
+   "support": 3
   },
   {
    "src": "type1",
@@ -7663,6 +8451,21 @@
   {
    "src": "type2",
    "rel": "CAN_LEAD_TO",
+   "dst": "eye_disease",
+   "evidence": [
+    {
+     "chunk_id": "S2-C005",
+     "sentence": "These include. pain, numbness, or tingling in the feet or hands; sexual problems; chest pain; vision loss;"
+    }
+   ],
+   "sources": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+   ],
+   "support": 1
+  },
+  {
+   "src": "type2",
+   "rel": "CAN_LEAD_TO",
    "dst": "heart_disease",
    "evidence": [
     {
@@ -7682,7 +8485,7 @@
    "evidence": [
     {
      "chunk_id": "S8-C002",
-     "sentence": "In a large global study of people with diabetes who take insulin, 4 in 5 people with type 1 diabetes and nearly half of those with type 2 diabetes reported a low blood sugar event at least once over a 4-week period."
+     "sentence": "Low blood glucose is common among people with type 1 diabetes and among people with type 2 diabetes who take insulin or some other diabetes medicines ."
     }
    ],
    "sources": [
@@ -7748,13 +8551,12 @@
    ],
    "sources": [
     "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes",
-    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
     "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes",
     "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes",
     "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
     "https://www.who.int/news-room/fact-sheets/detail/diabetes"
    ],
-   "support": 11
+   "support": 10
   },
   {
    "src": "type2",

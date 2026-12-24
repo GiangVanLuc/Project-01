@@ -1,0 +1,140 @@
+{
+ "note": "GraphRAG trước và sau khi sửa nhận diện ý định, bổ sung quan hệ cho biến chứng và chỉnh xếp hạng (24/12/2026). Tập test không dùng để chỉnh hệ thống.",
+ "before": {
+  "k": 4,
+  "graph": {
+   "backend": "local",
+   "built_at": "2026-12-23T01:05:00+07:00",
+   "sources": 16,
+   "chunks": 320,
+   "entities": 58,
+   "relations": 121
+  },
+  "dev": {
+   "BM25_en": {
+    "n": 12,
+    "hit": 12,
+    "mrr": 0.847,
+    "missed": []
+   },
+   "GraphRAG_vi": {
+    "n": 12,
+    "hit": 7,
+    "mrr": 0.424,
+    "missed": [
+     "Vì sao người tiểu đường bị hạ đường huyết?",
+     "Tiểu đường làm hỏng thận như thế nào?",
+     "Bệnh mắt do tiểu đường có dấu hiệu gì?",
+     "Người tiểu đường làm sao giảm nguy cơ đau tim và đột quỵ?",
+     "Làm sao phòng ngừa tổn thương thần kinh do tiểu đường?"
+    ]
+   }
+  },
+  "test": {
+   "BM25_en": {
+    "n": 24,
+    "hit": 20,
+    "mrr": 0.618,
+    "missed": [
+     "Vì sao tiểu đường lâu năm lại hại tim?",
+     "Bệnh võng mạc được điều trị ra sao?",
+     "Vì sao bàn chân người tiểu đường hay bị loét?",
+     "Ai hay bị hạ đường huyết?"
+    ],
+    "complication": "12/16",
+    "general": "8/8"
+   },
+   "GraphRAG_vi": {
+    "n": 24,
+    "hit": 4,
+    "mrr": 0.083,
+    "missed": [
+     "Những ai có nguy cơ cao bị suy thận do tiểu đường?",
+     "Nên làm gì để giữ thận khỏe khi mắc tiểu đường?",
+     "Vì sao tiểu đường lâu năm lại hại tim?",
+     "Huyết áp cao ảnh hưởng gì đến tim và thận?",
+     "Đau tức ngực có phải là dấu hiệu nhồi máu cơ tim không?",
+     "Người tiểu đường bảo vệ mắt như thế nào?",
+     "Bệnh võng mạc được điều trị ra sao?",
+     "Vì sao bàn chân người tiểu đường hay bị loét?",
+     "Chăm sóc bàn chân hằng ngày thế nào?",
+     "Khi nào người tiểu đường phải cắt cụt chân?",
+     "Tiểu đường gây bệnh nướu răng như thế nào?",
+     "Dấu hiệu viêm nướu ở người tiểu đường là gì?",
+     "Thần kinh bị tổn thương thì cảm thấy gì?",
+     "Ai hay bị hạ đường huyết?",
+     "Mỗi tuần nên vận động bao nhiêu phút?",
+     "Bữa ăn của người tiểu đường nên có những gì?",
+     "Hút thuốc hại gì cho người tiểu đường?",
+     "Từng bị tiểu đường thai kỳ thì làm sao tránh mắc tuýp 2?",
+     "Theo dõi đường huyết tại nhà ra sao?",
+     "Ngủ đủ giấc có lợi gì cho người tiểu đường?"
+    ],
+    "complication": "2/16",
+    "general": "2/8"
+   }
+  }
+ },
+ "after": {
+  "k": 4,
+  "graph": {
+   "backend": "local",
+   "built_at": "2026-12-24T16:50:36+07:00",
+   "sources": 16,
+   "chunks": 320,
+   "entities": 58,
+   "relations": 169
+  },
+  "dev": {
+   "BM25_en": {
+    "n": 12,
+    "hit": 12,
+    "mrr": 0.847,
+    "missed": []
+   },
+   "GraphRAG_vi": {
+    "n": 12,
+    "hit": 10,
+    "mrr": 0.611,
+    "missed": [
+     "Người tiểu đường làm sao giảm nguy cơ đau tim và đột quỵ?",
+     "Tổn thương thần kinh gây ra vấn đề gì ở bàn chân?"
+    ]
+   }
+  },
+  "test": {
+   "BM25_en": {
+    "n": 24,
+    "hit": 20,
+    "mrr": 0.618,
+    "missed": [
+     "Vì sao tiểu đường lâu năm lại hại tim?",
+     "Bệnh võng mạc được điều trị ra sao?",
+     "Vì sao bàn chân người tiểu đường hay bị loét?",
+     "Ai hay bị hạ đường huyết?"
+    ],
+    "complication": "12/16",
+    "general": "8/8"
+   },
+   "GraphRAG_vi": {
+    "n": 24,
+    "hit": 14,
+    "mrr": 0.399,
+    "missed": [
+     "Nên làm gì để giữ thận khỏe khi mắc tiểu đường?",
+     "Vì sao tiểu đường lâu năm lại hại tim?",
+     "Huyết áp cao ảnh hưởng gì đến tim và thận?",
+     "Người tiểu đường bảo vệ mắt như thế nào?",
+     "Chăm sóc bàn chân hằng ngày thế nào?",
+     "Thần kinh bị tổn thương thì cảm thấy gì?",
+     "Bữa ăn của người tiểu đường nên có những gì?",
+     "Từng bị tiểu đường thai kỳ thì làm sao tránh mắc tuýp 2?",
+     "Theo dõi đường huyết tại nhà ra sao?",
+     "Ngủ đủ giấc có lợi gì cho người tiểu đường?"
+    ],
+    "complication": "10/16",
+    "general": "4/8"
+   }
+  }
+ }
+}

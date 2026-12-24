@@ -1,0 +1,155 @@
+{
+ "note": "12 câu dùng để tìm lỗi GraphRAG ngày 24/12/2026 (tập phát triển).",
+ "questions": [
+  {
+   "q": "Ai dễ mắc tiền tiểu đường?",
+   "en": "Who is more likely to develop prediabetes?",
+   "gold": [
+    "S7-C004",
+    "S7-C005"
+   ],
+   "expect": [
+    "overweight",
+    "age",
+    "family_history",
+    "inactivity",
+    "tobacco",
+    "ethnicity"
+   ]
+  },
+  {
+   "q": "Hạ đường huyết có biểu hiện gì?",
+   "en": "What are the symptoms of low blood glucose?",
+   "gold": [
+    "S8-C004"
+   ],
+   "expect": [
+    "hunger",
+    "fatigue"
+   ]
+  },
+  {
+   "q": "Vì sao người tiểu đường bị hạ đường huyết?",
+   "en": "What causes low blood glucose in people with diabetes?",
+   "gold": [
+    "S8-C007",
+    "S8-C008",
+    "S8-C009"
+   ],
+   "expect": [
+    "medicines",
+    "insulin_therapy",
+    "physical_activity"
+   ]
+  },
+  {
+   "q": "Tiểu đường làm hỏng thận như thế nào?",
+   "en": "How does diabetes cause kidney damage?",
+   "gold": [
+    "S11-C004"
+   ],
+   "expect": [
+    "blood_vessels",
+    "high_blood_pressure"
+   ]
+  },
+  {
+   "q": "Ai dễ bị bệnh mắt do tiểu đường?",
+   "en": "Who is more likely to develop diabetic eye disease?",
+   "gold": [
+    "S10-C011"
+   ],
+   "expect": [
+    "high_blood_pressure",
+    "cholesterol",
+    "tobacco",
+    "ethnicity",
+    "age"
+   ]
+  },
+  {
+   "q": "Bệnh mắt do tiểu đường có dấu hiệu gì?",
+   "en": "What are the symptoms of diabetic eye disease?",
+   "gold": [
+    "S10-C013"
+   ],
+   "expect": [
+    "blurred_vision"
+   ]
+  },
+  {
+   "q": "Người tiểu đường làm sao giảm nguy cơ đau tim và đột quỵ?",
+   "en": "How can people with diabetes lower the chances of a heart attack or stroke?",
+   "gold": [
+    "S12-C010",
+    "S12-C011"
+   ],
+   "expect": [
+    "a1c",
+    "high_blood_pressure",
+    "cholesterol",
+    "quit_smoking"
+   ]
+  },
+  {
+   "q": "Làm sao phòng ngừa tổn thương thần kinh do tiểu đường?",
+   "en": "How can I prevent diabetic neuropathy (nerve damage)?",
+   "gold": [
+    "S13-C012"
+   ],
+   "expect": [
+    "physical_activity",
+    "healthy_eating",
+    "quit_smoking"
+   ]
+  },
+  {
+   "q": "Tổn thương thần kinh gây ra vấn đề gì ở bàn chân?",
+   "en": "What foot problems does nerve damage cause?",
+   "gold": [
+    "S13-C010"
+   ],
+   "expect": [
+    "foot_problems",
+    "infections"
+   ]
+  },
+  {
+   "q": "Xét nghiệm nào phát hiện tiền tiểu đường?",
+   "en": "Which blood tests are used to diagnose prediabetes?",
+   "gold": [
+    "S7-C012",
+    "S7-C013"
+   ],
+   "expect": [
+    "a1c",
+    "fpg",
+    "ogtt"
+   ]
+  },
+  {
+   "q": "Nguyên nhân gây tiểu đường thai kỳ là gì?",
+   "en": "What causes gestational diabetes?",
+   "gold": [
+    "S14-C002",
+    "S14-C003"
+   ],
+   "expect": [
+    "pancreas",
+    "insulin_resistance",
+    "overweight",
+    "family_history",
+    "genes"
+   ]
+  },
+  {
+   "q": "Dấu hiệu cảnh báo đột quỵ là gì?",
+   "en": "What are the warning signs of a stroke?",
+   "gold": [
+    "S12-C025",
+    "S12-C026"
+   ],
+   "expect": []
+  }
+ ]
+}

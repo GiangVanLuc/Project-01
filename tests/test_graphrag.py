@@ -111,3 +111,30 @@ def test_rejected_relations_not_in_kb():
     bad = {(r["src"], r["rel"], r["dst"]) for r in json.loads((DATA / "kb" / "rejected_relations.json").read_text(encoding="utf-8"))}
     assert bad and not bad & {(r["src"], r["rel"], r["dst"]) for r in kb["relations"]}
     assert len(kb["sources"]) >= 16
+
+
+@pytest.mark.parametrize("q,expected", [
+    ("Bệnh mắt do tiểu đường có dấu hiệu gì?", {"HAS_SYMPTOM"}),            # "do" không phải "đo"
+    ("Dấu hiệu cảnh báo đột quỵ là gì?", {"HAS_SYMPTOM"}),                  # "đột" không phải "đo"
+    ("Làm sao giảm nguy cơ đột quỵ?", {"PREVENTED_BY"}),
+    ("Đo đường huyết khi nào?", {"DIAGNOSED_OR_MONITORED_BY"}),
+    ("trieu chung tieu duong tuyp 1", {"HAS_SYMPTOM"}),                    # câu không dấu
+    ("What are the symptoms of diabetes?", {"HAS_SYMPTOM"}),
+])
+def test_intents_match_whole_words(q, expected):
+    assert set(GraphRAG.detect_intents(q)) == expected
+
+
+def test_accented_text_not_matched_by_unaccented_short_alias():
+    m = EntityMatcher("vi")
+    assert "kidney_disease" not in {e for e, _ in m.find("Bệnh nhân và người thân cần biết gì?")}
+    assert "kidney_disease" in {e for e, _ in m.find("tieu duong co hai than khong")}
+
+
+@pytest.mark.parametrize("q,src,rel,dst", [
+    ("Hạ đường huyết có biểu hiện gì?", "hypoglycemia", "HAS_SYMPTOM", "hunger"),
+    ("Yếu tố nguy cơ của bệnh thận?", "kidney_disease", "HAS_RISK_FACTOR", "high_blood_pressure"),
+    ("Làm sao phòng ngừa tổn thương thần kinh do tiểu đường?", "nerve_damage", "PREVENTED_BY", "quit_smoking"),
+])
+def test_complications_have_their_own_relations(rag, q, src, rel, dst):
+    assert any((f["src"], f["rel"], f["dst"]) == (src, rel, dst) for f in rag.ask(q)["facts"])

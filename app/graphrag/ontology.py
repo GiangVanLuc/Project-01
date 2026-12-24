@@ -39,11 +39,11 @@ ENTITIES = [
     E("thirst", "Symptom", "Increased thirst", "Khát nhiều",
       ["thirst", "thirsty"], ["khát", "khat nuoc", "uống nhiều nước"]),
     E("hunger", "Symptom", "Increased hunger", "Đói nhiều",
-      ["very hungry", "hunger", "eating more"], ["đói", "ăn nhiều", "thèm ăn"]),
+      ["very hungry", "hungry", "hunger", "eating more"], ["đói", "ăn nhiều", "thèm ăn"]),
     E("blurred_vision", "Symptom", "Blurred vision", "Nhìn mờ",
       ["blurred vision", "blurry vision", "vision changes"], ["nhìn mờ", "mờ mắt", "nhin mo"]),
     E("fatigue", "Symptom", "Fatigue / tiredness", "Mệt mỏi",
-      ["fatigue", "very tired", "tiredness", "feeling tired", "less tired"], ["mệt", "mệt mỏi", "uể oải"]),
+      ["fatigue", "tired", "very tired", "tiredness", "feeling tired", "less tired"], ["mệt", "mệt mỏi", "uể oải"]),
     E("slow_healing", "Symptom", "Sores that do not heal", "Vết thương lâu lành",
       ["sores that do not heal", "slow-healing", "heal better", "wounds"], ["lâu lành", "vết thương", "vết loét"]),
     E("infections", "Symptom", "Frequent infections", "Hay bị nhiễm trùng",
@@ -121,9 +121,9 @@ ENTITIES = [
       ["heart attack", "heart disease", "cardiovascular"], ["bệnh tim", "nhồi máu", "tim mạch", "đau tim"]),
     E("stroke", "Complication", "Stroke", "Đột quỵ", ["stroke"], ["đột quỵ", "tai biến"]),
     E("kidney_disease", "Complication", "Kidney disease / failure", "Bệnh thận, suy thận",
-      ["kidney failure", "kidney disease", "kidney problems", "kidneys to stop working"], ["thận", "suy thận"]),
+      ["kidney failure", "kidney disease", "kidney problems", "kidney damage", "kidneys to stop working"], ["thận", "suy thận"]),
     E("eye_disease", "Complication", "Eye disease / blindness", "Bệnh mắt, mù lòa",
-      ["blindness", "eye problems", "going blind", "retinopathy", "trouble seeing"], ["mù", "bệnh mắt", "võng mạc", "mắt", "thị lực"]),
+      ["blindness", "eye disease", "eye problems", "vision loss", "going blind", "retinopathy", "trouble seeing"], ["mù", "bệnh mắt", "võng mạc", "mắt", "thị lực"]),
     E("nerve_damage", "Complication", "Nerve damage (neuropathy)", "Tổn thương thần kinh",
       ["nerve damage", "neuropathy", "nerves"], ["thần kinh", "tổn thương thần kinh"]),
     E("amputation", "Complication", "Lower-limb amputation", "Cắt cụt chi dưới",
@@ -133,7 +133,7 @@ ENTITIES = [
     E("foot_problems", "Complication", "Foot problems / ulcers", "Biến chứng bàn chân",
       ["foot problems", "foot ulcers", "feet"], ["bàn chân", "loét chân"]),
     E("hypoglycemia", "Complication", "Low blood sugar (hypoglycemia)", "Hạ đường huyết",
-      ["low blood sugar", "hypoglycemia", "hypoglycaemia"], ["hạ đường huyết", "đường huyết thấp"]),
+      ["low blood glucose", "low blood sugar", "hypoglycemia", "hypoglycaemia"], ["hạ đường huyết", "đường huyết thấp"]),
 
     # ---------------- Treatment / management / prevention ----------------
     E("insulin_therapy", "Treatment", "Insulin therapy", "Điều trị bằng insulin",
@@ -166,7 +166,8 @@ ENTITIES = [
 
 ENTITY_BY_ID = {e["id"]: e for e in ENTITIES}
 
-# Quan hệ theo cặp (loại chủ thể → loại đối tượng). Chủ thể luôn là Disease.
+# Quan hệ theo cặp (loại chủ thể → loại đối tượng). Chủ thể là Disease, hoặc Complication ở trang
+# chuyên đề về biến chứng đó (xem builder.extract_complication_relations).
 RELATION_BY_TYPE = {
     "Symptom": "HAS_SYMPTOM",
     "RiskFactor": "HAS_RISK_FACTOR",
@@ -175,6 +176,15 @@ RELATION_BY_TYPE = {
     "Treatment": "MANAGED_BY",
     "BodyPart": "INVOLVES",
 }
+# Tiêu đề mục trên trang chuyên đề cho biết mục đó nói về loại quan hệ nào. Xét theo thứ tự.
+HEADING_RELATIONS = [
+    ("HAS_SYMPTOM", ("Symptom",), ("symptom", "warning sign")),
+    ("PREVENTED_BY", ("Treatment",), ("prevent", "lower my chances", "protect", "healthy")),
+    ("CAN_LEAD_TO", ("Complication",), ("problems does", "complications of", "affect my")),
+    ("HAS_RISK_FACTOR", ("RiskFactor", "Treatment"), ("more likely", "most likely", "increases my chances", "cause")),
+    ("DIAGNOSED_OR_MONITORED_BY", ("Test",), ("diagnose", "how can i tell")),
+    ("MANAGED_BY", ("Treatment",), ("treat",)),
+]
 PREVENTION_TRIGGERS = ["prevent", "delay", "lower your chance", "lower your risk", "reduce your risk"]
 RISK_TRIGGERS = ["risk", "more likely", "chance of developing", "cause"]
 
@@ -197,7 +207,7 @@ INTENTS = {
     "DIAGNOSED_OR_MONITORED_BY": ["xét nghiệm", "chẩn đoán", "kiểm tra", "đo", "test", "diagnos", "phát hiện", "theo dõi"],
     "CAN_LEAD_TO": ["biến chứng", "hậu quả", "nguy hiểm", "ảnh hưởng", "complication", "dẫn đến", "gây hại"],
     "MANAGED_BY": ["điều trị", "chữa", "kiểm soát", "quản lý", "sống chung", "treat", "manage", "chăm sóc"],
-    "PREVENTED_BY": ["phòng", "ngừa", "tránh", "dự phòng", "prevent", "làm chậm"],
+    "PREVENTED_BY": ["phòng", "ngừa", "giảm nguy cơ", "tránh", "dự phòng", "prevent", "làm chậm"],
 }
 # Từ khóa tiếng Anh để mở rộng truy vấn (câu hỏi tiếng Việt → nguồn tiếng Anh)
 INTENT_EN = {

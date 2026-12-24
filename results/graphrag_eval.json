@@ -10,7 +10,7 @@
   "translated_source_hit": 0.667,
   "graphrag_source_hit": 1.0,
   "baseline_source_hit": 0.167,
-  "avg_latency_ms": 23.2
+  "avg_latency_ms": 36.2
  },
  "rows": [
   {
@@ -22,7 +22,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 23
+   "latency_ms": 35
   },
   {
    "question": "Các dấu hiệu thường gặp của bệnh tiểu đường?",
@@ -33,7 +33,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 19
+   "latency_ms": 45
   },
   {
    "question": "Yếu tố nguy cơ của tiểu đường tuýp 2 là gì?",
@@ -44,7 +44,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 22
+   "latency_ms": 36
   },
   {
    "question": "Bệnh tiểu đường gây ra những biến chứng gì?",
@@ -55,7 +55,7 @@
    "translated_source_hit": false,
    "graphrag_source_hit": true,
    "baseline_source_hit": true,
-   "latency_ms": 20
+   "latency_ms": 27
   },
   {
    "question": "Làm sao phòng ngừa tiểu đường tuýp 2?",
@@ -66,7 +66,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 19
+   "latency_ms": 27
   },
   {
    "question": "Khát nhiều và tiểu nhiều là dấu hiệu của bệnh gì?",
@@ -77,7 +77,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 27
+   "latency_ms": 26
   },
   {
    "question": "Nguyên nhân gây tiểu đường tuýp 1?",
@@ -88,7 +88,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 29
+   "latency_ms": 33
   },
   {
    "question": "Tiểu đường thai kỳ có những yếu tố nguy cơ nào?",
@@ -99,7 +99,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 23
+   "latency_ms": 39
   },
   {
    "question": "Nhiễm toan ceton DKA có triệu chứng gì?",
@@ -110,7 +110,7 @@
    "translated_source_hit": true,
    "graphrag_source_hit": true,
    "baseline_source_hit": true,
-   "latency_ms": 23
+   "latency_ms": 39
   },
   {
    "question": "Người bệnh tiểu đường cần theo dõi xét nghiệm gì?",
@@ -121,7 +121,7 @@
    "translated_source_hit": false,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 27
+   "latency_ms": 42
   },
   {
    "question": "Kiểm soát bệnh tiểu đường tuýp 2 bằng cách nào?",
@@ -132,7 +132,7 @@
    "translated_source_hit": false,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 26
+   "latency_ms": 43
   },
   {
    "question": "tieu duong co bien chung o than va mat khong?",
@@ -143,7 +143,7 @@
    "translated_source_hit": false,
    "graphrag_source_hit": true,
    "baseline_source_hit": false,
-   "latency_ms": 20
+   "latency_ms": 43
   }
  ]
 }

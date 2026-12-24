@@ -148,5 +148,77 @@
   "rel": "DIAGNOSED_OR_MONITORED_BY",
   "dst": "kidney_test",
   "reason": "Câu gốc định nghĩa suy thận"
+ },
+ {
+  "src": "foot_problems",
+  "rel": "CAN_LEAD_TO",
+  "dst": "nerve_damage",
+  "reason": "Ngược chiều: tổn thương thần kinh dẫn đến biến chứng bàn chân"
+ },
+ {
+  "src": "heart_disease",
+  "rel": "PREVENTED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc chỉ khuyên hỏi đội ngũ y tế, không nêu cách điều trị hay phòng ngừa"
+ },
+ {
+  "src": "stroke",
+  "rel": "PREVENTED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc chỉ khuyên hỏi đội ngũ y tế, không nêu cách điều trị hay phòng ngừa"
+ },
+ {
+  "src": "eye_disease",
+  "rel": "MANAGED_BY",
+  "dst": "self_management",
+  "reason": "Câu gốc chỉ khuyên hỏi đội ngũ y tế, không nêu cách điều trị hay phòng ngừa"
+ },
+ {
+  "src": "hypoglycemia",
+  "rel": "MANAGED_BY",
+  "dst": "medicines",
+  "reason": "Câu gốc nói đây là nguyên nhân gây hạ đường huyết, không phải cách xử lý hay phòng ngừa"
+ },
+ {
+  "src": "hypoglycemia",
+  "rel": "PREVENTED_BY",
+  "dst": "medicines",
+  "reason": "Câu gốc nói đây là nguyên nhân gây hạ đường huyết, không phải cách xử lý hay phòng ngừa"
+ },
+ {
+  "src": "hypoglycemia",
+  "rel": "PREVENTED_BY",
+  "dst": "insulin_therapy",
+  "reason": "Câu gốc nói đây là nguyên nhân gây hạ đường huyết, không phải cách xử lý hay phòng ngừa"
+ },
+ {
+  "src": "hypoglycemia",
+  "rel": "PREVENTED_BY",
+  "dst": "physical_activity",
+  "reason": "Câu gốc nói đây là nguyên nhân gây hạ đường huyết, không phải cách xử lý hay phòng ngừa"
+ },
+ {
+  "src": "kidney_disease",
+  "rel": "HAS_RISK_FACTOR",
+  "dst": "healthy_eating",
+  "reason": "Câu gốc nói không theo chế độ ăn mới là nguy cơ"
+ },
+ {
+  "src": "nerve_damage",
+  "rel": "CAN_LEAD_TO",
+  "dst": "hypoglycemia",
+  "reason": "Câu gốc nói mất khả năng nhận biết hạ đường huyết, không phải gây hạ đường huyết"
+ },
+ {
+  "src": "stroke",
+  "rel": "HAS_SYMPTOM",
+  "dst": "fatigue",
+  "reason": "Câu gốc nói về dấu hiệu nhồi máu cơ tim ở phụ nữ"
+ },
+ {
+  "src": "stroke",
+  "rel": "HAS_SYMPTOM",
+  "dst": "nausea",
+  "reason": "Câu gốc nói về dấu hiệu nhồi máu cơ tim ở phụ nữ"
  }
 ]
